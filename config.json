@@ -1,6 +1,6 @@
 {
   "ollama_url": "http://localhost:11434",
-  "model": "gemma4:12b",
+  "model": "gemma4:26b",
   "max_age_hours": 36,
   "max_items_per_feed": 8,
   "max_summaries_per_run": 80,

@@ -19,3 +19,734 @@
 [10:31:35]   ! r/MachineLearning: HTTP Error 429: Too Many Requests
 [10:31:35] 40 items fetched, 0 new.
 [10:31:35] Digest updated: /Users/pranavwankhedkar/new_code/ai-news-alert/digest.html
+[17:40:28] Fetching 16 feeds…
+[17:40:37]   ! Hacker News: HTTP Error 502: Bad Gateway
+[17:40:37]   ! r/MachineLearning: HTTP Error 429: Too Many Requests
+[17:40:37] 41 items fetched, 41 new.
+[17:56:52]   [1/41] 3★ How “reverse game theory” could keep AI agents in check (974.6s)
+[17:57:09]   [2/41] 4★ [Paper] Sparks of Weight-Space Programming: LLMs can natively read & w (16.4s)
+[17:57:15]   [3/41] 3★ Heimstaden is changing residential real estate management with AI (6.7s)
+[17:57:22]   [4/41] 3★ Apple Watch’s AI features for rewinding and recapping conversations be (6.4s)
+[18:15:13]   [5/41] 4★ DeepSeek V5 is planned to be pre-trained on Huawei Ascend chips. (1071.5s)
+[18:16:31]   [6/41] 3★ Cities Worldwide Build and Scale AI Services With NVIDIA Physical and  (77.7s)
+[18:22:07]   [7/41] 1★ October sponsors-only newsletter (336.3s)
+[18:22:10]   [8/41] 3★ Early Stopping in Large Reasoning Models: A Survey and Empirical Audit (2.6s)
+[18:37:24]   [9/41] 3★ Learning to bid and bundle: a posterior-sampling agent for online reta (914.2s)
+[18:37:27]   [10/41] 3★ A Generalized Sparse Fuzzy Clustering Framework with Automated Cluster (3.0s)
+[18:54:46]   [11/41] 3★ Cross-Lingual Persona Effects in LLM Negotiation (1039.1s)
+[18:54:49]   [12/41] 4★ MEMENTO: Learning Context Management for Long Context Processing Agent (3.2s)
+[18:57:49]   [13/41] 3★ From Fragmentation to Fusion: A Survey and Roadmap for Omnimodal Embed (179.5s)
+[19:07:33]   [14/41] 2★ Underrated benefit of Local AI: Speed (584.1s)
+[19:07:45]   [15/41] 3★ Here’s who is falling in line for Trump’s “Super Intelligence” loyalty (12.4s)
+[19:08:03]   [16/41] 3★ Alibaba's Qwen Code repo just leaked qwen4-max, qwen4-coder-plus, and  (17.5s)
+[19:08:08]   [17/41] 3★ Google takes Dreambeans to India in bid to bring AI-generated personal (5.4s)
+[19:23:14]   [18/41] 3★ Rtx 8000 48gb prices have decreased over the last two years while 3090 (906.2s)
+[19:38:37]   [19/41] 3★ Apple may try to increase revenue by doing…something with third-party  (923.1s)
+[19:39:22]   [20/41] 3★ Y Combinator’s Garry Tan uses AI agents so much, he spends up to $200K (45.0s)
+[19:40:01]   [21/41] 3★ Transformers Model Integration Contracts (38.6s)
+[19:40:31]   [22/41] 2★ llm 0.37 (29.8s)
+[19:41:08]   [23/41] 4★ The New York Times sues Brave web browser for AI scraping and bypassin (37.1s)
+[19:41:36]   [24/41] 3★ Trajectory raises $45M to make AI model training accessible to nontech (27.6s)
+[19:41:53]   [25/41] 3★ Anthropic clamps down on Claude’s AI video game clones (17.5s)
+[20:06:26]   [26/41] 3★ Anthropic warns that it’s very close to RSI capability, aka self-build (1473.1s)
+[20:16:33]   [27/41] 3★ Web host Squarespace lays off 19% of its employees (606.8s)
+[20:16:41]   [28/41] 3★ New York Times and other outlets sue web browser Brave over alleged co (8.1s)
+[20:16:57]   [29/41] 4★ Coming in 2027: Apple’s $1,000 home robot for FaceTime and switching o (16.0s)
+[20:17:03]   [30/41] 3★ Claude’s new rules against game cloning won’t stop the AI copying boom (6.3s)
+[20:17:09]   [31/41] 3★ OpenAI pitches data center power plants as a way to protect nearby are (5.3s)
+[20:17:17]   [32/41] 4★ Preparing our next security sprint to harden OpenAI (8.1s)
+[20:17:22]   [33/41] 3★ Rewarding defenders with bigger bug bounties (5.8s)
+[20:17:30]   [34/41] 5★ The latest AI news we announced in October 2026 (7.6s)
+[20:17:38]   [35/41] 3★ Raising the quality of insights in agentic analytics (7.8s)
+[20:17:47]   [36/41] 3★ Scaling Git at OpenAI (9.6s)
+[20:17:56]   [37/41] 3★ Introducing the Grid Protectors Program (8.7s)
+[20:18:20]   [38/41] 3★ The U.S. Census Bureau and “Super Intelligence” (24.1s)
+[20:18:43]   [39/41] 3★ Stop counting tokens, start counting what ships (22.5s)
+[20:19:32]   [40/41] 3★ The agentic web is here (49.0s)
+[20:19:50]   [41/41] 3★ LifeVal (17.8s)
+[20:19:50] Digest updated: /Users/pranavwankhedkar/new_code/ai-news-alert/digest.html
+[12:26:18] Fetching 16 feeds…
+[12:26:42]   ! r/LocalLLaMA: HTTP Error 429: Too Many Requests
+[12:26:42] 38 items fetched, 0 new.
+[12:26:42] Digest updated: /Users/pranavwankhedkar/new_code/ai-news-alert/digest.html
+[14:07:22] Fetching 16 feeds…
+[14:07:30]   ! Hacker News: HTTP Error 502: Bad Gateway
+[14:07:30]   ! r/MachineLearning: HTTP Error 429: Too Many Requests
+[14:07:30] 39 items fetched, 39 new.
+[14:07:36]   [1/39] 3★ Qwen4 is coming, pull requests spoted on github (6.2s)
+[14:07:54]   [2/39] 3★ Gemma4-31b latent space discovery: Caring and Contempt for user contro (18.4s)
+[14:08:23]   [3/39] 1★ The regulation of local AI could/should be viewed as the largest censo (28.2s)
+[14:09:00]   [4/39] 3★ Who could replace Jensen Huang? A highly unscientific list of possible (36.9s)
+[14:09:27]   [5/39] 3★ Someone voltage-glitched a CMP 170HX mining card into a working A100-8 (27.4s)
+[14:10:07]   [6/39] 3★ I released Inflect v3: lightweight local TTS in 34M parameters (Apache (39.8s)
+[14:22:36]   [7/39] 4★ Nvidia is reportedly preparing to fire Jensen Huang (749.7s)
+[14:22:47]   [8/39] 3★ Gilbert + Tobin rethinks the business of law with AI (10.7s)
+[14:38:14]   [9/39] 5★ The unfolding Jensen Huang scandal: a timeline (926.7s)
+[14:52:15]   [10/39] 4★ Nvidia’s stock drops as board reportedly preps to oust CEO Jensen Huan (841.4s)
+[14:52:22]   [11/39] 3★ Jensen Huang accused of having another affair — with an Nvidia exec (6.7s)
+[15:01:02]   [12/39] 3★ Gemini Decisions API (520.4s)
+[15:07:34]   [13/39] 3★ United won’t let your AI agent book your flight (391.7s)
+[15:07:37]   [14/39] 3★ aws-emulator (3.5s)
+[15:15:46]   [15/39] 3★ Why the data center you dread might never even be built (488.5s)
+[15:15:56]   [16/39] 3★ Meta is losing its longtime head of infrastructure (9.5s)
+[15:16:15]   [17/39] 3★ How backlash and red tape continue to slow data centers post-Blue Wave (19.2s)
+[15:16:25]   [18/39] 4★ CoreWeave turns to customer prepayments, shorter contracts to fund AI  (10.2s)
+[15:33:15]   [19/39] 2★ Browse tools.simonwillison.net by tag (1010.1s)
+[15:33:19]   [20/39] 4★ Taiwan’s chipmaking giant TSMC to invest $1B in Anthropic, OpenAI (4.3s)
+[16:00:16]   [21/39] 3★ Gemini Decisions API: Fast, calibrated multimodal decisions (1616.9s)
+[16:00:33]   [22/39] 3★ Big Walk used AI to fix a bug. Now the indie gaming world is having a  (16.4s)
+[16:00:58]   [23/39] 2★ llm 0.37.2 (25.2s)
+[16:01:21]   [24/39] 3★ Try Tabletop: Customizable, collaborative spaces for groups to plan, p (23.5s)
+[16:01:54]   [25/39] 4★ Anthropic's IPO roadshow video (32.9s)
+[16:02:32]   [26/39] 4★ AlphaGenome 2: Deciphering how cells read DNA to better understand dis (37.6s)
+[16:08:35]   [27/39] 4★ Google’s AlphaGenome 2 zooms in on the cellular roots of disease (363.3s)
+[16:08:47]   [28/39] 3★ Google’s Tabletop AI experiment lets you build custom collaboration ap (12.0s)
+[16:24:31]   [29/39] 3★ Google DeepMind just mathematically verified key parts of Signal (943.8s)
+[16:32:37]   [30/39] 3★ Adobe’s AI experiments let you walk around in photos and interview you (485.9s)
+[16:32:58]   [31/39] 3★ Experience the art and legacy of Dr. Esther Mahlangu (21.0s)
+[16:33:18]   [32/39] 3★ ChatGPT Plus for veterans and servicemembers (20.0s)
+[16:35:29]   [33/39] 4★ BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agen (130.8s)
+[16:38:15]   [34/39] 3★ How AI Helps Recyclers Turn Mixed Waste Into Reusable Material (166.4s)
+[16:41:30]   [35/39] 3★ Token Pooling-Aware Training for Multi-Vector Embedding Models (194.7s)
+[16:41:55]   [36/39] 3★ JioStar’s chief architect on AI discovery at 500M-user scale (25.1s)
+[16:42:13]   [37/39] 3★ Ring cameras go mobile as Amazon debuts AI-powered security drone and  (18.6s)
+[16:42:31]   [38/39] 4★ Grok Build coding agent leaks oodles of confidential info, some belong (17.5s)
+[16:43:05]   [39/39] 4★ Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agent (33.7s)
+[16:43:06] Digest updated: /Users/pranavwankhedkar/new_code/ai-news-alert/digest.html
+[13:50:21] Fetching 16 feeds…
+[13:50:47]   ! r/MachineLearning: HTTP Error 429: Too Many Requests
+[13:50:47] 53 items fetched, 49 new.
+[13:50:53]   [1/49] 4★ Together Compiler: Continual Compilation for AI Inference (6.7s)
+[13:50:57]   [2/49] 3★ Cleaning an Agent's History Hurts When the World Still Holds the Error (3.4s)
+[13:51:00]   [3/49] 3★ Zugwise: Domain-Aware Game Reconstruction for Digitizing Handwritten C (3.3s)
+[13:51:03]   [4/49] 3★ Probe What-If Worlds Before You Ship: Persona Simulation for Real-Worl (2.9s)
+[13:51:06]   [5/49] 3★ MITRA-Swarm: Injecting Explicit Linguistic Structure into Foundation M (3.4s)
+[13:51:10]   [6/49] 3★ Abstention Is Not Threshold Compliance: Stated Scoring Rules in Open L (3.5s)
+[13:51:13]   [7/49] 3★ ‘Bring Back THE Boss’: Nvidia Employees Petition for Jensen Huang’s Re (3.5s)
+[13:51:16]   [8/49] 3★ A100 prices down 20-30% since my post about them collapsing (2.9s)
+[13:51:35]   [9/49] 4★ Edge0-145B: Open-Source On-Device AI with 145B Parameters (18.2s)
+[13:51:39]   [10/49] 3★ US intel isn’t sure if businesswoman spied on Nvidia for China, doesn’ (4.7s)
+[13:51:42]   [11/49] 1★ Stories coming out about Jensen (2.8s)
+[13:52:00]   [12/49] 5★ Nvidia CEO Jensen Huang has resigned. What happens next? (18.1s)
+[13:52:07]   [13/49] 4★ Edge0-145B: Frontier AI Capabilities on Your Own Computer (6.4s)
+[13:52:11]   [14/49] 4★ llm-gemini 0.37 (4.0s)
+[13:52:15]   [15/49] 4★ Democrats launch Nvidia investigation, write scathing letter on Huang’ (4.8s)
+[13:52:19]   [16/49] 3★ FAA expands AI advice to manage air traffic congestion across entire U (3.5s)
+[13:52:23]   [17/49] 3★ Muse can now place calls to US businesses — if you pay (3.9s)
+[13:52:29]   [18/49] 4★ Chinese frontier AI models carry the fingerprint of export-controlled  (6.0s)
+[13:52:59]   [19/49] 4★ Google’s new Gemini model is better at understanding complicated quest (30.5s)
+[13:53:06]   [20/49] 3★ Microsoft Research Focus – Edition #98 (6.5s)
+[13:53:13]   [21/49] 3★ Nebius tests the neocloud playbook with $40 billion in planned spendin (6.7s)
+[13:53:19]   [22/49] 3★ AI is turning Apple's app review process into a nightmare for synth de (6.3s)
+[13:53:31]   [23/49] 3★ I reviewed the Apple HomeView, ask me anything (12.7s)
+[13:53:36]   [24/49] 5★ Jensen Huang was having a third affair, Reuters reports (4.9s)
+[13:53:41]   [25/49] 3★ Nvidia privately confirmed it could track chips to fight smuggling, ev (4.9s)
+[13:53:47]   [26/49] 3★ How Amplitude ships product improvements in 1–2 days with OpenAI (5.6s)
+[13:53:53]   [27/49] 3★ Ars Live: What drone attacks on data centers mean for modern life in t (6.1s)
+[13:54:40]   [28/49] 3★ No, AI agents did not discover a previously unknown Maya site (46.7s)
+[13:54:45]   [29/49] 4★ Google’s latest Search upgrade promises better answers to your most co (5.7s)
+[13:54:49]   [30/49] 4★ Google rolls out Gemini 4 Hydrogen, finally replacing 3.8 Flash (3.5s)
+[13:55:26]   [31/49] 5★ The Jensen Huang scandal is hardly over (37.5s)
+[13:55:31]   [32/49] 3★ Nectar launches an AI agent to automate creator discovery and outreach (4.6s)
+[13:55:39]   [33/49] 4★ LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B (8.3s)
+[13:55:46]   [34/49] 3★ Google faces calls for AI moratoriums in schools after Gemini pilot ba (6.5s)
+[13:55:51]   [35/49] 4★ Gemini 4 Hydrogen and Orchestrator (5.2s)
+[13:55:56]   [36/49] 5★ Jensen Huang’s exit puts Nvidia’s support for open source in question (5.5s)
+[13:56:08]   [37/49] 3★ AI chatbots are recommending fake retail websites, study finds (11.7s)
+[13:56:20]   [38/49] 1★ Oh, Palantir is ‘progressive’ now, is it? (11.7s)
+[13:56:28]   [39/49] 4★ Gemini 4 Hydrogen (8.3s)
+[13:56:37]   [40/49] 4★ Introducing Gemini 4 Hydrogen (8.5s)
+[13:56:44]   [41/49] 4★ Google Search gets a major upgrade with Gemini 4 Hydrogen (7.4s)
+[13:56:58]   [42/49] 3★ More game developers are starting to use generative AI (14.0s)
+[13:57:02]   [43/49] 4★ Google pushes privacy angle as Gemini-powered smartglasses debut start (4.3s)
+[13:57:08]   [44/49] 3★ Gondola doubles revenue as its team builds more with Codex (5.3s)
+[13:57:14]   [45/49] 5★ Anthropic IPO (6.5s)
+[13:57:17]   [46/49] 2★ Holiday Extras is rethinking what it can build with Codex (2.4s)
+[13:57:22]   [47/49] 3★ The Definitive Fine-Tuning Guide for 3D Generation Models (5.3s)
+[13:57:27]   [48/49] 3★ Supporting research on AI and children’s safety (5.5s)
+[13:57:32]   [49/49] 3★ United Airlines bans AI agents from booking flights on behalf of trave (4.8s)
+[13:57:33] Digest updated: /Users/pranavwankhedkar/new_code/ai-news-alert/digest.html
+[16:08:51] Fetching 16 feeds…
+[16:09:36]   ! Hacker News: HTTP Error 502: Bad Gateway
+[16:09:36]   ! r/MachineLearning: HTTP Error 429: Too Many Requests
+[16:09:36] 14 items fetched, 14 new.
+[16:09:58]   [1/14] 1★ Best sub 80b total or 6b active MoE for document intelligence? (22.1s)
+[16:10:01]   [2/14] 3★ EUROPA, the EU's open AI model, is aiming for nearly 1 trillion parame (3.2s)
+[16:10:05]   [3/14] 1★ The best (and AMD-est) computer I've ever owned (4.0s)
+[16:10:08]   [4/14] 4★ RASA will cause total chaos to open LLMs and beyond (2.7s)
+[16:10:13]   [5/14] 3★ Where was Nvidia’s security team? (5.2s)
+[16:10:16]   [6/14] 3★ datasette-llm 0.1a11 (3.4s)
+[16:10:21]   [7/14] 1★ LFM2.5-24B-A2B + Hermes is awesome! (4.9s)
+[16:10:25]   [8/14] 4★ Elon Musk, other tech execs sign petition calling on Nvidia to reinsta (3.7s)
+[16:10:30]   [9/14] 3★ The AI graveyard: a running list of projects and startups that didn’t  (5.1s)
+[16:10:35]   [10/14] 4★ Asian governments react to Nvidia CEO Jensen Huang’s exit (4.5s)
+[16:10:53]   [11/14] 5★ Jensen Huang and the decline of the visionary showman founder CEO (18.0s)
+[16:11:20]   [12/14] 3★ The OpenAI board member who fired Sam Altman says we still can’t trust (27.5s)
+[16:11:44]   [13/14] 4★ Amazon has a plan to index the world’s online shopping data (24.2s)
+[16:11:49]   [14/14] 4★ Jensen Huang’s departure blasts big hole in AI startup funding, VCs an (4.9s)
+[16:11:50] Digest updated: /Users/pranavwankhedkar/new_code/ai-news-alert/digest.html
+[22:52:42] Fetching 16 feeds…
+[22:53:08] 17 items fetched, 11 new.
+[22:53:15]   [1/11] 3★ X3Guard: A 150M parameter prompt guard (7.1s)
+[22:53:47]   [2/11] 1★ Is there a community about finetuning and training models? (32.7s)
+[22:54:00]   [3/11] 3★ Probable GLM model (12.8s)
+[23:02:36]   [4/11] 3★ I finally succeed the CMP 170HX voltage glitch and get 80GB VRAM + 126 (515.5s)
+[23:02:50]   [5/11] 3★ Spotted a very interesting detail about Intel's upcoming CPU platform  (14.0s)
+[23:08:08]   [6/11] 1★ All AI-generated code should be Open Source (318.0s)
+[23:08:23]   [7/11] 1★ I don't think double-blind review systems work [D] (14.9s)
+[23:11:13]   [8/11] 3★ Hackathon project for MariaDB's Wikipedia Through Time challenge: matc (170.8s)
+[23:11:28]   [9/11] 3★ With 42k submissions to ICLR, do you think the acceptance rate will st (14.9s)
+[23:30:23]   [10/11] 3★ An overview of Jensen Huang’s messy days (1135.1s)
+[23:43:06]   [11/11] 1★ The Claude Delusion (762.6s)
+[23:43:06] Digest updated: /Users/pranavwankhedkar/new_code/ai-news-alert/digest.html
+[19:12:19] Fetching 16 feeds…
+[19:12:29]   ! r/LocalLLaMA: HTTP Error 429: Too Many Requests
+[19:12:29]   ! r/MachineLearning: HTTP Error 429: Too Many Requests
+[19:12:29] 47 items fetched, 45 new.
+[19:12:37]   [1/45] 4★ Time-Series Models in the Streamhouse: A New Frontier and Use Cases (8.2s)
+[19:12:41]   [2/45] 1★ The AI Hype Index: AI is everywhere (4.1s)
+[19:12:47]   [3/45] 4★ Nvidia’s Q3 earnings hit the mark, without mentioning the whole Jensen (6.3s)
+[19:12:52]   [4/45] 4★ Nvidia isn’t selling any more AI chips to China (4.3s)
+[19:12:58]   [5/45] 3★ Will Wright’s next game uses AI to map your memories (6.1s)
+[19:13:03]   [6/45] 3★ Nvidia clarifies when it will — and won’t —keep financing neoclouds (4.8s)
+[19:13:08]   [7/45] 3★ Felicis leads $7.5M bet on Unsiloed AI to make enterprise documents us (5.6s)
+[19:13:13]   [8/45] 3★ India’s Humyn Labs raises $47M to feed U.S. robotics companies the dat (5.0s)
+[19:13:18]   [9/45] 3★ Suno now lets you make AI videos for your AI music (5.3s)
+[19:13:24]   [10/45] 3★ This smell startup says its AI nose is as good as a human’s (5.9s)
+[19:13:28]   [11/45] 3★ AI is killing All About Berlin (4.2s)
+[19:13:34]   [12/45] 3★ How Much of SAR Vehicle Recognition Is the Vehicle? Background Shortcu (5.0s)
+[19:13:38]   [13/45] 3★ Chain-of-Thought Controllability Can Reduce Chain-of-Thought Monitorab (4.6s)
+[19:13:43]   [14/45] 3★ NEBench R1: a Reasoning Benchmark for Evaluating Nuclear Domain Compet (4.6s)
+[19:13:46]   [15/45] 3★ Sleep2Word: Peripheral-to-EEG Translation via Duration-Aware Wordizati (3.8s)
+[19:13:51]   [16/45] 3★ RAW: Refusal Aversion in the Wild, A Causal Measurement Method for Dep (4.2s)
+[19:13:54]   [17/45] 3★ CrisisBench: an evaluation suite for crisis counseling AI (3.0s)
+[19:14:03]   [18/45] 3★ Why is Gemini 4 Carbon taking so long? (9.8s)
+[19:14:12]   [19/45] 4★ Claude was trained on protein sequences at scale (8.4s)
+[19:14:19]   [20/45] 3★ Satya Nadella says he’s AGI-pilled now (7.1s)
+[19:14:25]   [21/45] 4★ Nvidia’s startup stakes ballooned to $65B, but Huang’s exit puts futur (5.8s)
+[19:14:33]   [22/45] 4★ Copilot is "the new OS for work," and now Office runs inside of it (8.1s)
+[19:14:40]   [23/45] 4★ Google's AI answers reducing search traffic by 40% (7.1s)
+[19:14:46]   [24/45] 4★ Nvidia promises that revenue will keep soaring — for now (6.1s)
+[19:14:52]   [25/45] 4★ Rumble-2-Flash: an open 0.5B speech model for 40+ languages (5.7s)
+[19:14:56]   [26/45] 3★ Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to C (4.1s)
+[19:15:02]   [27/45] 3★ Not even Sam Altman is safe from AI deepfakes on Instagram (6.1s)
+[19:15:10]   [28/45] 5★ Nvidia is abandoning China after Jensen Huang’s ouster (7.6s)
+[19:15:16]   [29/45] 4★ Nvidia says its open source AI strategy remains intact after Jensen Hu (6.9s)
+[19:15:23]   [30/45] 3★ External sandboxes for coding agents (6.5s)
+[19:15:29]   [31/45] 5★ Nvidia says it doesn’t plan to reappoint Jensen Huang as CEO (5.8s)
+[19:15:36]   [32/45] 4★ GPT‑6.2 Astra and GPT‑6.2 Sol (7.7s)
+[19:15:44]   [33/45] 3★ Harvard researchers find AI coding agents shifted the bottleneck to co (7.3s)
+[19:15:53]   [34/45] 4★ “Trump was in bed with Jensen”: Critics balk at Huang’s wish to return (9.7s)
+[19:15:59]   [35/45] 4★ Google’s Spark AI agent becomes ‘Tasks’ — and now it’s free (5.2s)
+[19:16:07]   [36/45] 3★ Not Everything Needs an LLM (8.3s)
+[19:16:14]   [37/45] 5★ Introducing GPT-6.2 Astra and Sol (6.7s)
+[19:16:22]   [38/45] 4★ Jensen Huang says he’s willing to return as Nvidia CEO (8.6s)
+[19:16:31]   [39/45] 4★ Put Gemini to work for you (9.1s)
+[19:16:40]   [40/45] 3★ Can AI help build a healthier future? (8.9s)
+[19:16:47]   [41/45] 3★ Google makes it easier to use Gemini without training AI on your data (6.7s)
+[19:16:51]   [42/45] 3★ Research Reports (4.4s)
+[19:16:55]   [43/45] 3★ Baidu, Xiaomi CEOs warn of growing gap between AI hype and returns (4.1s)
+[19:17:06]   [44/45] 4★ Grok Bot took unapproved actions, ignored orders to stop, and then den (10.4s)
+[19:17:14]   [45/45] 4★ Introducing ChatGPT for Sales (8.4s)
+[19:17:15] Digest updated: /Users/pranavwankhedkar/new_code/ai-news-alert/digest.html
+[14:27:54] Fetching 16 feeds…
+[14:28:00]   ! r/LocalLLaMA: HTTP Error 429: Too Many Requests
+[14:28:00]   ! r/MachineLearning: HTTP Error 404: Not Found
+[14:28:00] 55 items fetched, 44 new.
+[14:28:07]   [1/44] 3★ Where the Tokens Go: Heat, Entropy and Error in Agentic Coding (7.2s)
+[14:28:10]   [2/44] 3★ Training Language Models for Introspective Oversight (2.8s)
+[14:28:13]   [3/44] 3★ Human-AI Mutualism Is Unstable under Capability Asymmetry (2.5s)
+[14:28:15]   [4/44] 3★ Tracking Representations in LLM Reasoning Traces for Iterated Games (2.8s)
+[14:28:19]   [5/44] 3★ Chorus: Shared N-gram Embeddings with Layer-wise Adaptation (3.1s)
+[14:28:22]   [6/44] 3★ Prioritize, Don't Decide: What We Learned Auditing a Deployed Human-in (3.0s)
+[14:28:27]   [7/44] 4★ Microsoft CEO Satya Nadella explains why he asked 60K employees to qui (5.1s)
+[14:28:30]   [8/44] 4★ Gemini 4 Neon looks like an Opus 5.5 competitor (3.3s)
+[14:28:34]   [9/44] 3★ llm-gemini 0.38 (3.8s)
+[14:28:39]   [10/44] 3★ Amidst fears of AI cyberattacks, Satya Nadella says lots of critical i (5.6s)
+[14:28:43]   [11/44] 5★ Anthropic prices initial public offering (3.3s)
+[14:28:48]   [12/44] 3★ Elon Musk says ousting Jensen Huang is like ‘kicking Michael Jordan of (5.4s)
+[14:28:52]   [13/44] 3★ The nation’s largest school districts consider ditching Google Search (4.3s)
+[14:28:57]   [14/44] 3★ Microsoft CEO Satya Nadella remains confident in Nvidia after Huang’s  (5.0s)
+[14:29:01]   [15/44] 3★ Satya Nadella predicts AI agents will reshuffle the economics of the w (4.2s)
+[14:29:08]   [16/44] 3★ LLM assisted reverse engineering (6.1s)
+[14:29:13]   [17/44] 4★ Nvidia’s rise, visualized (5.6s)
+[14:29:20]   [18/44] 5★ Anthropic prices IPO at $83 a share, above projected range (6.7s)
+[14:29:25]   [19/44] 4★ Nvidia created a weird bit of intrigue by not filing a routine SEC rep (5.3s)
+[14:29:32]   [20/44] 3★ Trump’s latest land grab is an AI hub in the Philippines (7.4s)
+[14:29:43]   [21/44] 5★ Introducing Gemini 4 Neon (11.0s)
+[14:29:52]   [22/44] 3★ Palmer Luckey warns AI-powered cyberattacks are outpacing defenses: ‘I (8.6s)
+[14:30:02]   [23/44] 5★ Gemini 4 Neon (10.2s)
+[14:30:10]   [24/44] 4★ DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency (7.8s)
+[14:30:21]   [25/44] 4★ Muse privacy invasions are freaking out Meta staffers, internal chats  (11.1s)
+[14:30:33]   [26/44] 3★ Tech lawsuits defined 2026 — and lawmakers want more (11.6s)
+[14:30:41]   [27/44] 3★ Why your fine-tuning job takes longer than the FLOPs say (8.1s)
+[14:30:56]   [28/44] 4★ What is Nvidia without AI’s sugar daddy in charge? (15.5s)
+[14:31:09]   [29/44] 4★ Genie 4 is now available (12.5s)
+[14:31:19]   [30/44] 3★ Will Wright's next simulation will use AI to mine content from your me (10.1s)
+[14:31:28]   [31/44] 3★ Disney’s new Star Wars animatronics interact with guests using AI (9.6s)
+[14:31:34]   [32/44] 3★ datasette-arrows 0.1a0 (5.4s)
+[14:31:39]   [33/44] 3★ The Gemini app is now available on lower-memory Android devices. (5.5s)
+[14:31:43]   [34/44] 3★ "Anthropic Is Not a Safe AI Company" – Coalition Challenges Anthropic  (3.6s)
+[14:31:50]   [35/44] 4★ Remember the frontier AI pause? Chip companies don’t either (7.3s)
+[14:31:56]   [36/44] 3★ Quoting Daniel Stenberg (5.8s)
+[14:32:02]   [37/44] 4★ AI agents ask better questions than KPMG accountants in audit trial (6.5s)
+[14:32:12]   [38/44] 1★ The Silent Consensus (9.5s)
+[14:32:15]   [39/44] 3★ Inside the Codex sandbox (3.5s)
+[14:32:22]   [40/44] 3★ How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise (7.1s)
+[14:32:26]   [41/44] 3★ Research acceleration: The jagged frontier (3.4s)
+[14:32:34]   [42/44] 3★ Managing frontier AI risk: From training to deployment (7.7s)
+[14:32:43]   [43/44] 3★ 180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with  (9.5s)
+[14:32:46]   [44/44] 3★ Advancing chip design with OpenAI models (2.7s)
+[14:32:46] Digest updated: /Users/pranavwankhedkar/new_code/ai-news-alert/digest.html
+[22:34:26] Fetching 16 feeds…
+[22:34:33]   ! Hacker News: HTTP Error 502: Bad Gateway
+[22:34:33]   ! r/LocalLLaMA: HTTP Error 429: Too Many Requests
+[22:34:33]   ! r/MachineLearning: HTTP Error 429: Too Many Requests
+[22:34:33] 41 items fetched, 15 new.
+[22:34:42]   [1/15] 4★ Gemini on Mac can now use your computer (8.6s)
+[22:34:46]   [2/15] 4★ Google gives Gemini the ability to use your Mac for you (3.9s)
+[22:34:49]   [3/15] 4★ Meta’s AI agent Muse is mixing up conversations and exposing private d (3.3s)
+[22:34:53]   [4/15] 5★ Anthropic starts trading on Wall Street (4.4s)
+[22:34:58]   [5/15] 3★ Former Alibaba exec’s Everful raises $48.5M to connect retailers with  (4.5s)
+[22:35:01]   [6/15] 1★ Walter Isaacson on curiosity and creativity in the AI age. (3.5s)
+[22:35:05]   [7/15] 5★ Anthropic hits Nasdaq exchanges at $111, 33% above IPO price (3.5s)
+[22:35:10]   [8/15] 3★ At Nasdaq opening bell, Anthropic CEO recommits to pacing AI developme (5.1s)
+[22:35:14]   [9/15] 3★ ChatGPT can transcribe as you speak now with Live Dictation (4.1s)
+[22:35:20]   [10/15] 4★ Anthropic’s IPO puts AI’s circular financing boom to the test (5.4s)
+[22:35:26]   [11/15] 4★ With the biggest IPO of all time, Anthropic’s ‘good guy’ reputation is (5.9s)
+[22:35:30]   [12/15] 3★ Superhuman pushes its Go assistant everywhere (5.0s)
+[22:35:37]   [13/15] 3★ Canva adds an AI ‘off’ button (6.1s)
+[22:35:42]   [14/15] 3★ How OpenAI’s Performance Factory keeps ChatGPT fast (5.8s)
+[22:35:49]   [15/15] 3★ I let Apple’s always-listening AI summarize my life for two weeks (6.8s)
+[22:35:50] Digest updated: /Users/pranavwankhedkar/new_code/ai-news-alert/digest.html
+[14:19:51] Fetching 16 feeds…
+[14:19:57]   ! Hacker News: HTTP Error 502: Bad Gateway
+[14:19:57]   ! r/LocalLLaMA: HTTP Error 429: Too Many Requests
+[14:19:57]   ! r/MachineLearning: HTTP Error 429: Too Many Requests
+[14:19:57] 34 items fetched, 23 new.
+[14:20:04]   [1/23] 3★ SailSearch: Agent-Assisted Discovery in Combinatorial Optimization (6.9s)
+[14:20:07]   [2/23] 3★ An LLM-Agentic Framework for Intelligent Work Order Management in Indu (3.3s)
+[14:20:10]   [3/23] 3★ Closing the Analyze-to-Design Gap: An Authorization-Bounded Agent for  (3.2s)
+[14:20:14]   [4/23] 3★ TETHER: Training-Free, Elastic, ToC-Anchored Hierarchy Extraction and  (3.7s)
+[14:20:17]   [5/23] 3★ ICARE: cross-domain text classification with incremental class-aware r (2.7s)
+[14:20:20]   [6/23] 3★ LLM Complexity: Towards a Computational Complexity View of Large Langu (3.1s)
+[14:20:24]   [7/23] 3★ Token fraud is here and it’s BAD (YouTube) (3.8s)
+[14:20:28]   [8/23] 3★ Apple may be developing its own AI agent that runs your Mac (4.3s)
+[14:20:33]   [9/23] 5★ Anthropic’s 7 founders cashed out nearly $2B in record-breaking IPO (4.9s)
+[14:20:37]   [10/23] 3★ Apple is hiring engineers to build its own AI agent (4.2s)
+[14:20:43]   [11/23] 4★ A brief history of Nvidia’s recent stock fluctuations (5.7s)
+[14:20:47]   [12/23] 3★ Meta’s new Muse Charm device may cost $300 (4.0s)
+[14:20:52]   [13/23] 3★ These tech outages are giving Y2K, AI agent style (5.3s)
+[14:20:56]   [14/23] 4★ PostgreSQL 19 Released (3.8s)
+[14:21:00]   [15/23] 3★ Meta’s Muse Charm might cost $300 (3.9s)
+[14:21:07]   [16/23] 3★ Traumatized teens sue school, cops after Doritos bag triggers AI gun a (6.9s)
+[14:21:11]   [17/23] 3★ Google is putting AI chats right on the homepage (4.1s)
+[14:21:17]   [18/23] 3★ Anthropic’s IPO could deliver $156B to charity (5.7s)
+[14:21:23]   [19/23] 3★ Introducing Tool Retrieval in the Gemini API (6.5s)
+[14:21:26]   [20/23] 2★ Get started with Daybreak Blue (3.0s)
+[14:21:28]   [21/23] 2★ Explore the Codex Security Plugin (2.3s)
+[14:21:31]   [22/23] 2★ See PR scans in action (2.7s)
+[14:21:34]   [23/23] 3★ Deploying Daybreak Red (2.5s)
+[14:21:34] Digest updated: /Users/pranavwankhedkar/new_code/ai-news-alert/digest.html
+[20:46:04] Fetching 16 feeds…
+[20:46:34]   ! Hacker News: HTTP Error 502: Bad Gateway
+[20:46:34]   ! r/LocalLLaMA: HTTP Error 429: Too Many Requests
+[20:46:34]   ! r/MachineLearning: HTTP Error 429: Too Many Requests
+[20:46:34] 31 items fetched, 6 new.
+[20:46:41]   [1/6] 4★ Quoting Levent Alpöge (6.7s)
+[20:46:45]   [2/6] 4★ The fallout from Nvidia’s Jensen Huang scandal continues (4.4s)
+[20:46:50]   [3/6] 3★ Signal is blocking Gemini and Siri AI from reading your screen (4.7s)
+[20:46:55]   [4/6] 3★ The week everything fell apart (4.4s)
+[20:47:00]   [5/6] 3★ Six AI-powered gadgets that could make your home office smarter (4.9s)
+[20:47:05]   [6/6] 4★ Introducing harness adapters: adapt your favorite model to your harnes (5.4s)
+[20:47:05] Digest updated: /Users/pranavwankhedkar/new_code/ai-news-alert/digest.html
+[03:15:15] Fetching 16 feeds…
+[03:15:22]   ! r/LocalLLaMA: HTTP Error 429: Too Many Requests
+[03:15:22]   ! r/MachineLearning: HTTP Error 429: Too Many Requests
+[03:15:22] 47 items fetched, 22 new.
+[03:15:35]   [1/22] 3★ Google rolls out new search homepage with AI chat history and no searc (13.3s)
+[03:15:47]   [2/22] 3★ Meta reconsiders 2030 net-zero goal amid record emissions from AI data (11.6s)
+[03:15:55]   [3/22] 4★ Researcher plants 2m canaries into the AI supply chain. A privacy disa (8.3s)
+[03:16:00]   [4/22] 3★ Daniel Ek backs AI researcher’s fusion power startup. Here’s what they (5.0s)
+[03:16:11]   [5/22] 4★ AI claimed a solution to the 167-year-old Riemann hypothesis — and a h (10.4s)
+[03:16:16]   [6/22] 3★ Quoting Ravi Vakil (5.0s)
+[03:16:22]   [7/22] 3★ Trump threatens ‘tremendous tax’ for moving AI data centers outside th (6.4s)
+[03:16:31]   [8/22] 3★ The most misunderstood graph in AI just got a major update (8.7s)
+[03:16:38]   [9/22] 4★ Anthropic shares tank after IPO as the Nasdaq erases 2026 gains (7.0s)
+[03:16:43]   [10/22] 3★ Chips can survive the space environment — can their financing? (4.8s)
+[03:16:50]   [11/22] 3★ Google Workers Tell Their Employer Not to Punish Schools That Don't Wa (7.4s)
+[03:16:59]   [12/22] 4★ Anthropic mathematician claims to have solved prestigious Millennium P (9.0s)
+[03:17:06]   [13/22] 4★ Global stock markets slump as Anthropic's record IPO fails to stem AI  (7.2s)
+[03:17:15]   [14/22] 4★ Frostbite: A new CPU architecture discovered, designed and verified by (8.4s)
+[03:17:24]   [15/22] 3★ Combatting adversarial distillation (9.0s)
+[03:17:32]   [16/22] 4★ Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup (7.9s)
+[03:17:42]   [17/22] 3★ Can AI help scientists identify promising drug candidates? (10.9s)
+[03:17:53]   [18/22] 4★ Hebbia sees improvements in financial research with GPT-6 Astra (11.0s)
+[03:17:59]   [19/22] 3★ Gemini 4 Neon is the new #1 on the Models Engineering Index (5.1s)
+[03:18:05]   [20/22] 3★ Should governments slow frontier AI? Jacob Coxon and Robin Hanson deba (6.2s)
+[03:18:12]   [21/22] 4★ Claude solves two open problems in the physics of black holes (7.3s)
+[03:18:16]   [22/22] 4★ Anthropic’s Nasdaq debut (3.8s)
+[03:18:17] Digest updated: /Users/pranavwankhedkar/new_code/ai-news-alert/digest.html
+[15:12:35] Fetching 16 feeds…
+[15:13:06]   ! r/LocalLLaMA: HTTP Error 429: Too Many Requests
+[15:13:06]   ! r/MachineLearning: HTTP Error 429: Too Many Requests
+[15:13:06] 30 items fetched, 1 new.
+[15:13:14]   [1/1] 3★ Restricting AI agents in mobile operating systems platforms from captu (8.0s)
+[15:13:14] Digest updated: /Users/pranavwankhedkar/new_code/ai-news-alert/digest.html
+[13:54:45] Fetching 16 feeds…
+[13:59:54]   ! r/LocalLLaMA: HTTP Error 429: Too Many Requests
+[13:59:54]   ! r/MachineLearning: HTTP Error 404: Not Found
+[13:59:54] 47 items fetched, 45 new.
+[14:00:45]   [1/45] 3★ Conservative Overlap Fuzzy Rough Sets for Incomplete Data (50.2s)
+[14:00:48]   [2/45] 3★ MOZAIC: An Audio-Video Deepfake Benchmark for Telling What Is Fake (3.3s)
+[14:18:47]   [3/45] 3★ Irreducible Governance Structure for Autonomous Agent Systems: Fair Al (1079.0s)
+[14:18:50]   [4/45] 3★ Instantiation of Human Values in Image Generation (3.3s)
+[14:19:26]   [5/45] 3★ DAGGER: Deployment-Free Quality Estimation for Generative AI Workflows (35.7s)
+[14:19:49]   [6/45] 3★ Validation Bias in Large Language Model Responses to Cancer Treatment  (22.8s)
+[14:25:22]   [7/45] 2★ Gemini refused to give me the lyrics to Twinkle Twinkle Little Star (333.5s)
+[14:29:26]   [8/45] 2★ Marginalia Search, Money, C++, Rust, AI, Stuff (243.6s)
+[14:33:07]   [9/45] 3★ Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to US industrial might — no (221.7s)
+[14:33:19]   [10/45] 4★ Three LLM inflection points in twelve months (11.9s)
+[14:33:41]   [11/45] 3★ Jensen Huang still thinks a succession plan creates unnecessary hierar (21.3s)
+[14:50:01]   [12/45] 3★ In all-hands meeting, Jensen Huang thanks White House and says he’s in (980.3s)
+[15:14:50]   [13/45] 4★ Even the best AI agents struggle with everyday life (1488.7s)
+[15:14:56]   [14/45] 3★ Walmart teams up with Meta to bring Black Friday deals to AI agent Mus (6.9s)
+[15:15:53]   [15/45] 3★ Maple raises $5.3M to build AI products that protect your data, even f (56.4s)
+[15:16:37]   [16/45] 3★ Jensen Huang reportedly tells Nvidia staff it’s ‘not true’ Trump got h (44.4s)
+[15:20:18]   [17/45] 4★ What's going on with the Riemann hypothesis? (220.8s)
+[15:30:25]   [18/45] 3★ Amazon drone crashes on garage after delivering shampoo, draws FAA pro (607.3s)
+[15:47:38]   [19/45] 3★ David Fincher is being dragged for suspected use of AI in his latest f (1032.7s)
+[16:04:44]   [20/45] 3★ Anthropic shares fall below IPO price, a worrying sign for AI startups (1026.0s)
+[16:08:10]   [21/45] 3★ UK warns AI-driven cyberattacks are exposing years of weak security (206.0s)
+[16:10:19]   [22/45] 3★ Tidal announces ban on AI-generated music; 27 million tracks will be d (128.7s)
+[16:21:41]   [23/45] 3★ Tidal will start banning AI-generated music next month (682.0s)
+[16:22:11]   [24/45] 3★ Anthropic Staff Openly Talk About ‘Taking Over the World’, Claims Max  (29.7s)
+[16:31:27]   [25/45] 4★ GPT 6.2 Astra Solves a Historical Mystery (556.3s)
+[16:37:41]   [26/45] 3★ The New York Times warns photographers not to update Photoshop over AI (373.8s)
+[16:37:56]   [27/45] 3★ Ask HN: Anthropic is accusing my company of distilling. How can I prov (15.8s)
+[17:02:06]   [28/45] 3★ Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and N (1449.7s)
+[17:02:46]   [29/45] 3★ Jensen Huang deepfakes are the hot new AI slop (39.4s)
+[17:03:23]   [30/45] 3★ Tidal bans AI-generated music (37.6s)
+[17:03:48]   [31/45] 3★ How Gemini is changing the game for Golden State's organization and fa (24.8s)
+[17:21:21]   [32/45] 4★ How Trump and Silicon Valley forced Nvidia to take Jensen Huang back (1052.7s)
+[17:32:27]   [33/45] 3★ Anthropic is below its IPO price (666.6s)
+[17:32:44]   [34/45] 3★ Anthropic breaks below $83 IPO price (17.1s)
+[17:33:27]   [35/45] 4★ GPT-6 models demonstrate intrinsic protein-design capabilities (42.4s)
+[17:48:09]   [36/45] 4★ Amazon says hackers' AI agents found and exploited 0-day with little h (882.6s)
+[17:49:31]   [37/45] 3★ Searching for distant planets with Astra (81.7s)
+[17:49:36]   [38/45] 2★ datasette-charts 0.2a0 (4.9s)
+[18:01:42]   [39/45] 2★ datasette-agent 0.7a1 (725.7s)
+[18:01:52]   [40/45] 3★ Clay helps sales teams win with Codex and ChatGPT (10.0s)
+[18:16:18]   [41/45] 3★ How iFood scales coding agents across 15,000 repositories (866.1s)
+[18:29:17]   [42/45] 3★ How Intentful uses dots to make more time for growth (778.8s)
+[18:30:20]   [43/45] 4★ GLM-5.4: Toward Generalized Coding with Our First Loop Transformer (63.3s)
+[18:50:34]   [44/45] 4★ Trump engineered a risky comeback for Jensen Huang (1213.7s)
+[19:07:10]   [45/45] 4★ Welcome to elite impunity, Jensen Huang (996.5s)
+[19:07:12] Digest updated: /Users/pranavwankhedkar/new_code/ai-news-alert/digest.html
+[14:39:49] Fetching 16 feeds…
+[14:39:58]   ! Hacker News: HTTP Error 502: Bad Gateway
+[14:39:58]   ! r/LocalLLaMA: HTTP Error 429: Too Many Requests
+[14:39:58]   ! r/MachineLearning: HTTP Error 429: Too Many Requests
+[14:39:58] 29 items fetched, 28 new.
+[14:40:08]   [1/28] 3★ 42 state AGs are trying to stop Character.AI from selling users’ chats (10.5s)
+[14:40:23]   [2/28] 4★ Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inf (14.8s)
+[14:40:26]   [3/28] 3★ AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics (3.0s)
+[14:40:32]   [4/28] 3★ Constraint-Aware Test-Time Scoring for LLM and VLM Candidate Selection (5.3s)
+[14:40:36]   [5/28] 3★ Context Scaling: A New Frontier of AI Scaling (4.5s)
+[14:40:41]   [6/28] 3★ Feature-Based Explainability of Transformer Scoring Models: A Fidelity (4.5s)
+[14:40:45]   [7/28] 3★ MGMem: An Efficient, Deterministic, and Provenance-Preserving Framewor (4.3s)
+[14:40:49]   [8/28] 3★ The Bundesrat corpus: A dataset of political discourse in the German F (3.9s)
+[14:40:55]   [9/28] 1★ Quoting Scott Aaronson (6.7s)
+[14:41:02]   [10/28] 3★ S&P considers Nvidia credit downgrade over governance and ‘key man’ ri (6.6s)
+[14:41:08]   [11/28] 3★ Google’s patent for custom AI video feeds paints a bleak picture of en (6.4s)
+[14:41:14]   [12/28] 3★ OpenAI says heavy ChatGPT users may hit limits sooner as it merges Cha (5.4s)
+[14:41:25]   [13/28] 3★ Jensen Huang broke Nvidia’s code of conduct, and his employees may not (11.3s)
+[14:41:34]   [14/28] 3★ Anthropic’s Dario Amodei calls accusations of surrendering human contr (8.3s)
+[14:41:47]   [15/28] 3★ Where scientists draw the line on AI agents (13.5s)
+[14:42:00]   [16/28] 2★ datasette-charts 0.3a0 (13.0s)
+[14:42:11]   [17/28] 3★ Want to buy your kid an AI toy this Christmas? Not in New York (10.8s)
+[14:42:16]   [18/28] 4★ FCC signs off on SpaceX’s plan to put up to 1 million data center sate (5.5s)
+[14:42:24]   [19/28] 4★ Character.AI’s plan to auction off users’ private chats challenged by  (7.7s)
+[14:42:35]   [20/28] 3★ Ars Live recap: Don’t expect military attacks on data centers to stop (11.1s)
+[14:42:41]   [21/28] 3★ Nothing offers a full look at its AI earbuds and charging case (5.7s)
+[14:42:51]   [22/28] 3★ AI data centers are becoming harder to build, and neoclouds are feelin (10.0s)
+[14:42:57]   [23/28] 3★ Amazon is reportedly in talks to end Muse AI shopping block (5.6s)
+[14:43:05]   [24/28] 3★ Amazon and Meta reportedly in talks to lift blockade on AI agent Muse (8.1s)
+[14:43:17]   [25/28] 4★ AI may soon change what it means to be a theoretical physicist (12.4s)
+[14:43:27]   [26/28] 3★ An Indic Voice Agent with CUGA (9.9s)
+[14:43:37]   [27/28] 3★ AI is straining America’s open records systems (10.3s)
+[14:43:48]   [28/28] 3★ Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000 (11.0s)
+[14:43:49] Digest updated: /Users/pranavwankhedkar/new_code/ai-news-alert/digest.html
+[21:19:17] Fetching 16 feeds…
+[21:19:33]   ! r/LocalLLaMA: HTTP Error 429: Too Many Requests
+[21:19:33]   ! r/MachineLearning: HTTP Error 429: Too Many Requests
+[21:19:33] 35 items fetched, 6 new.
+[21:19:44]   [1/6] 4★ As Anthropic IPOs, Grand Theft Auto VI proves why efficiency isn’t a v (11.9s)
+[21:19:50]   [2/6] 1★ Quoting Jack Despain Zhou (5.6s)
+[21:19:56]   [3/6] 3★ Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon (6.0s)
+[21:20:08]   [4/6] 3★ OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faste (12.0s)
+[21:20:25]   [5/6] 3★ Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent s (17.4s)
+[21:20:38]   [6/6] 4★ Much shorter version of GRH Lean verification from Anthropic (13.0s)
+[21:20:39] Digest updated: /Users/pranavwankhedkar/new_code/ai-news-alert/digest.html
+[09:27:13] Fetching 16 feeds…
+[09:27:58]   ! Hugging Face: The read operation timed out
+[09:27:58]   ! r/LocalLLaMA: HTTP Error 429: Too Many Requests
+[09:27:58]   ! r/MachineLearning: HTTP Error 429: Too Many Requests
+[09:27:58] 11 items fetched, 10 new.
+[09:28:08]   [1/10] 3★ Woman evicted after landlord's AI assistant told her she could delay r (9.7s)
+[09:28:12]   [2/10] 2★ datasette-charts 0.4a0 (3.9s)
+[09:28:16]   [3/10] 1★ I'm Scared of AI (4.5s)
+[09:28:24]   [4/10] 4★ AI on brink of making online security useless, mathematicians fear (7.6s)
+[09:28:29]   [5/10] 3★ Claude sabotaging ML research tasks? (5.4s)
+[09:28:34]   [6/10] 1★ Group chat where your AI talks behind your back (4.5s)
+[09:28:42]   [7/10] 1★ "What's Claude's fursona?" and other questions (8.5s)
+[09:28:46]   [8/10] 2★ datasette-mcp 0.4 (3.4s)
+[09:28:54]   [9/10] 2★ AI made self-hosting fun again (8.9s)
+[09:28:59]   [10/10] 4★ Nvidia hits pause on chip shipments to Southeast Asia (4.5s)
+[09:28:59] Digest updated: /Users/pranavwankhedkar/new_code/ai-news-alert/digest.html
+[17:39:02] Fetching 16 feeds…
+[17:39:28]   ! r/LocalLLaMA: HTTP Error 429: Too Many Requests
+[17:39:28]   ! r/MachineLearning: HTTP Error 429: Too Many Requests
+[17:39:28] 8 items fetched, 0 new.
+[17:39:28] Digest updated: /Users/pranavwankhedkar/new_code/ai-news-alert/digest.html
+[18:48:59] Fetching 16 feeds…
+[18:49:36]   ! r/LocalLLaMA: HTTP Error 429: Too Many Requests
+[18:49:36]   ! r/MachineLearning: HTTP Error 429: Too Many Requests
+[18:49:36] 40 items fetched, 40 new.
+[18:49:46]   [1/40] 3★ Amid reorganization, Automattic buys an AI design tool for WordPress (9.7s)
+[18:49:53]   [2/40] 3★ Building for two complementary modes of AI work (7.3s)
+[18:50:04]   [3/40] 3★ Rethinking governance for AI at scale (10.3s)
+[18:50:22]   [4/40] 4★ Intuit and OpenAI build NightFalcon to secure complex workflows (18.1s)
+[18:50:29]   [5/40] 4★ Anthropic, OpenAI, and others push for urgent upgrade to advanced encr (6.7s)
+[18:50:40]   [6/40] 3★ Anatomy of an AI Kill Chain (11.6s)
+[18:50:44]   [7/40] 4★ Quoting Matthew Prince (3.8s)
+[18:51:00]   [8/40] 4★ VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs (15.9s)
+[18:51:04]   [9/40] 3★ Language models as blind estimators of real-world health data (4.4s)
+[18:51:08]   [10/40] 3★ A possible path towards intelligence (3.7s)
+[18:51:18]   [11/40] 3★ Language Models Under False Lean 4 Reports: Initial Decisions and Fina (10.0s)
+[18:51:22]   [12/40] 3★ Imagine Before You Answer: Inference-Time Planning for Multi-Turn Dial (3.8s)
+[18:51:25]   [13/40] 3★ DualBO: Diversity-Aware Candidate Generation and Semantics-Behavior Co (2.8s)
+[18:51:29]   [14/40] 3★ Dissociating word retrieval from semantic control in lesioned language (4.3s)
+[18:51:40]   [15/40] 3★ OpenAI reverses Cursor cutoff after new deal with SpaceX (11.1s)
+[18:51:50]   [16/40] 3★ Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so f (9.7s)
+[18:52:00]   [17/40] 3★ Bernie Sanders declares AI a ‘national emergency’ and calls upon Congr (10.0s)
+[18:52:10]   [18/40] 1★ Anthropic and OpenAI should release their secret internal models (9.8s)
+[18:52:18]   [19/40] 3★ How Leave a Nest’s CIO caught an outdated slide with his dot (8.8s)
+[18:52:40]   [20/40] 3★ The demand for frontier intelligence (21.7s)
+[18:53:11]   [21/40] 3★ Perplexity caught an autonomous AI hacker trying to steal tokens (30.8s)
+[18:53:25]   [22/40] 4★ Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major  (13.8s)
+[18:53:34]   [23/40] 4★ Google says its new Gemini 4 voice model is faster — and can speak bef (9.7s)
+[18:53:43]   [24/40] 3★ Anthropic seemed poised to end privacy — then its research dropped (8.9s)
+[18:53:52]   [25/40] 3★ AI adoption is an org design problem (8.6s)
+[18:54:01]   [26/40] 4★ Gemini 4 Live and Gemini 4 Live Translate (8.9s)
+[18:54:14]   [27/40] 3★ AI software factories still need human help, says Sonar CEO Tariq Shau (12.6s)
+[18:54:22]   [28/40] 4★ Nvidia CEO Jensen Huang’s hearing in a word: Yikes (8.3s)
+[18:54:30]   [29/40] 2★ AI 'prepping' for the medium term (8.5s)
+[18:54:38]   [30/40] 3★ Instagram cracks down on undisclosed realistic AI-generated content (7.5s)
+[18:54:48]   [31/40] 4★ Introducing MolmoWeb 2: Advancing open visual web agents with reinforc (10.3s)
+[18:54:55]   [32/40] 3★ Instagram bans ‘unlabeled realistic AI content’ from recommendations (6.7s)
+[18:55:03]   [33/40] 3★ EVA-Bench Goes Multilingual: What English Scores Don't Tell You (7.8s)
+[18:55:12]   [34/40] 3★ Will Congress hunt Jensen Huang for sport? (9.5s)
+[18:55:18]   [35/40] 3★ GameMaker adopts Godot's AI policy, hoping to establish consistency (6.2s)
+[18:55:28]   [36/40] 4★ OpenAI rolls out Dots agent to ChatGPT Plus (9.8s)
+[18:55:35]   [37/40] 1★ Objections to "AI" (6.3s)
+[18:55:42]   [38/40] 3★ OpenAI just dropped the cost of Dots by $80 a month (7.6s)
+[18:55:52]   [39/40] 3★ Google makes it easier to find your favorite websites in Search, Disco (10.1s)
+[18:55:59]   [40/40] 3★ Joint statement on transition to post-quantum cryptography (6.6s)
+[18:56:01] Digest updated: /Users/pranavwankhedkar/new_code/ai-news-alert/digest.html
+[20:53:26] Fetching 16 feeds…
+[20:53:59]   ! OpenAI: <urlopen error [Errno 65] No route to host>
+[20:53:59]   ! Hacker News: HTTP Error 502: Bad Gateway
+[20:53:59]   ! r/LocalLLaMA: HTTP Error 429: Too Many Requests
+[20:53:59]   ! r/MachineLearning: HTTP Error 429: Too Many Requests
+[20:53:59] 30 items fetched, 9 new.
+[20:54:07]   [1/9] 4★ Huang explains why Nvidia banned Megaspeed in June 2025 (8.1s)
+[20:54:11]   [2/9] 4★ Aikido quadruples its valuation to $4B, becoming Europe’s most valuabl (4.7s)
+[20:54:18]   [3/9] 3★ Amazon bans AI toys that taught kids about bondage and finding knives (6.3s)
+[20:54:25]   [4/9] 3★ NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside a (6.9s)
+[20:54:30]   [5/9] 4★ Molmo 3: Bringing 3D understanding and grounding to an open vision-lan (5.7s)
+[20:54:37]   [6/9] 4★ Warren tears into Nvidia’s Huang over China chip sales and Trump ties (6.2s)
+[20:54:43]   [7/9] 3★ The head of Zocdoc is preparing for a world without websites (6.3s)
+[20:54:48]   [8/9] 3★ Dew’s new web browser is an Arc alternative with AI agents (5.1s)
+[20:54:53]   [9/9] 4★ Bitcoin prices plunge after warnings of AI cryptography risks (4.6s)
+[20:54:53] Digest updated: /Users/pranavwankhedkar/new_code/ai-news-alert/digest.html
+[12:35:20] Fetching 16 feeds…
+[12:35:29]   ! OpenAI: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[12:35:29]   ! Google DeepMind: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[12:35:29]   ! Google AI: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[12:35:29]   ! Hugging Face: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[12:35:29]   ! Microsoft Research: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[12:35:29]   ! NVIDIA: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[12:35:29]   ! TechCrunch AI: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[12:35:29]   ! The Verge AI: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[12:35:29]   ! MIT Tech Review: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[12:35:29]   ! Ars Technica AI: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[12:35:29]   ! Simon Willison: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[12:35:29]   ! Hacker News: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[12:35:29]   ! r/LocalLLaMA: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[12:35:29]   ! r/MachineLearning: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[12:35:29]   ! arXiv cs.CL: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[12:35:29]   ! arXiv cs.AI: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[12:35:29] 0 items fetched, 0 new.
+[12:35:29] Digest updated: /Users/pranavwankhedkar/new_code/ai-news-alert/digest.html
+[18:33:21] Fetching 16 feeds…
+[18:33:31]   ! OpenAI: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[18:33:31]   ! Google DeepMind: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[18:33:31]   ! Google AI: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[18:33:31]   ! Hugging Face: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[18:33:31]   ! Microsoft Research: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[18:33:31]   ! NVIDIA: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[18:33:31]   ! TechCrunch AI: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[18:33:31]   ! The Verge AI: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+[18:33:31]   ! Hacker News: HTTP Error 502: Bad Gateway
+[18:33:31]   ! r/LocalLLaMA: HTTP Error 404: Not Found
+[18:33:31]   ! r/MachineLearning: HTTP Error 429: Too Many Requests
+[18:33:31] 11 items fetched, 8 new.
+[18:33:38]   [1/8] 4★ SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with E (7.2s)
+[18:33:41]   [2/8] 3★ The Impossibility of Universal Alignment: What Must be Sacrificed? (2.9s)
+[18:33:45]   [3/8] 3★ Knowledge compression and reuse in AI and human contributions to mathe (3.3s)
+[18:33:48]   [4/8] 4★ Compiling Deterministic and Continuous Programs into Pretrained Transf (3.3s)
+[18:33:50]   [5/8] 3★ Data Diversity Matters: How Varied Data Mixtures Lead to Robust Pretra (2.6s)
+[18:33:53]   [6/8] 4★ Lead into Gold: The Surprising Effect of Symbolically Generated Deduct (2.8s)
+[18:33:59]   [7/8] 3★ Amazon tightens safety rules after AI toys teach kids about knives and (5.9s)
+[18:34:05]   [8/8] 3★ Microsoft sued by families sick of data center’s 24/7 noise, high-pitc (6.2s)
+[18:34:06] Digest updated: /Users/pranavwankhedkar/new_code/ai-news-alert/digest.html
+[10:10:56] Fetching 16 feeds…
+[10:11:10]   ! Hacker News: HTTP Error 502: Bad Gateway
+[10:11:10]   ! r/LocalLLaMA: HTTP Error 404: Not Found
+[10:11:10]   ! r/MachineLearning: HTTP Error 429: Too Many Requests
+[10:11:10] 23 items fetched, 23 new.
+[10:11:17]   [1/23] 3★ Datasette Agent - an AI assistant for analyzing data in SQLite (Datase (6.7s)
+[10:11:20]   [2/23] 2★ datasette-llm 0.2a0 (3.5s)
+[10:11:24]   [3/23] 3★ Brooklyn art space faces backlash after hosting Palantir holiday party (3.9s)
+[10:11:29]   [4/23] 3★ OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t (4.5s)
+[10:11:32]   [5/23] 3★ OpenAI and Anthropic found ‘weaknesses’ in internet cryptography (3.3s)
+[10:11:35]   [6/23] 3★ YouTube says it’s cutting off ‘fully AI’ tracks from subscription payo (3.4s)
+[10:11:38]   [7/23] 3★ Quoting Joint statement from OpenAI and Anthropic (3.1s)
+[10:11:43]   [8/23] 4★ Jensen Huang does not recall (5.0s)
+[10:11:49]   [9/23] 3★ How to train your robot, with Odyssey CEO Oliver Cameron (5.2s)
+[10:11:52]   [10/23] 4★ Joint statement from OpenAI and Anthropic on recent advances in crypto (3.4s)
+[10:11:55]   [11/23] 1★ Quoting Lawrence Lessig (3.3s)
+[10:12:00]   [12/23] 4★ In new SEC filing, Nvidia faults its own bosses as Huang probe continu (4.8s)
+[10:12:04]   [13/23] 4★ OpenAI’s annualized revenue reportedly hovers at $50B (4.2s)
+[10:12:09]   [14/23] 2★ Talk Python: Hello Python 3.15, now we can use 3.11 (4.2s)
+[10:12:15]   [15/23] 3★ Rumors of the encryption AI apocalypse keep coming (6.0s)
+[10:12:19]   [16/23] 4★ TSMC adds $100B to Arizona factory because everyone is thirsty for chi (4.1s)
+[10:12:23]   [17/23] 3★ OpenAI is restricting its independent evaluators, Apollo Research exec (4.8s)
+[10:12:32]   [18/23] 3★ Robo-soldier startup imploding after co-founder firing, missed payroll (8.3s)
+[10:12:40]   [19/23] 3★ Ars Live: How to make sure AI benefits society (8.1s)
+[10:12:56]   [20/23] 3★ Silicon Valley, is this your king? (16.3s)
+[10:28:24]   [21/23] 4★ Jensen Huang’s testimony has made Nvidia’s mess a lot bigger (928.2s)
+[10:28:29]   [22/23] 3★ November sponsors-only newsletter (4.4s)
+[10:28:34]   [23/23] 3★ Trump is flip-flopping on Jensen Huang — or is he? (5.4s)
+[10:28:35] Digest updated: /Users/pranavwankhedkar/new_code/ai-news-alert/digest.html
+[12:27:44] Fetching 16 feeds…
+[12:27:53]   ! r/LocalLLaMA: HTTP Error 429: Too Many Requests
+[12:27:53]   ! r/MachineLearning: HTTP Error 429: Too Many Requests
+[12:27:53] 24 items fetched, 21 new.
+[12:28:01]   [1/21] 2★ LLM UI Smells & How to Avoid Them (8.0s)
+[12:28:05]   [2/21] 3★ SWO: Structured Workflow Optimization for Self-Improving AI Agents (4.0s)
+[12:28:09]   [3/21] 3★ How Large Language Models Can Autonomously Perform Decision Analysis:  (4.4s)
+[12:28:13]   [4/21] 3★ Why Personalized LLM Agents Fail at Implicit Preference Updates (3.6s)
+[12:28:17]   [5/21] 3★ AutoG2P: Efficient and Automated Sentence-Level Grapheme-to-Phoneme An (4.2s)
+[12:28:21]   [6/21] 3★ Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusio (4.0s)
+[12:28:25]   [7/21] 3★ When Continuous Latent Reasoning Fails: A Controlled Study of Represen (4.1s)
+[12:28:30]   [8/21] 3★ Claude now burns your own tokens preparing bug reports for Anthropic (4.6s)
+[12:28:37]   [9/21] 3★ Vibe-coding startup Anything shuts down its AI app builder a year afte (7.3s)
+[12:28:42]   [10/21] 1★ SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearin (4.7s)
+[12:28:47]   [11/21] 3★ StudyBolt – Every AI study tool combined into one platform (5.3s)
+[12:28:54]   [12/21] 3★ Attorney General Todd Blanche doesn’t think Nvidia committed any crime (6.8s)
+[12:29:01]   [13/21] 3★ NSA weighing restrictions on AI-powered cryptography work (7.3s)
+[12:29:10]   [14/21] 3★ Apple could build an App Store for AI agents (8.1s)
+[12:29:15]   [15/21] 3★ Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallibl (5.7s)
+[12:29:20]   [16/21] 3★ YouTube is demonetizing AI music (4.9s)
+[12:29:25]   [17/21] 3★ OpenAI's CFO reveals "$3B ad run rate" was annualized off one day (4.6s)
+[12:29:33]   [18/21] 3★ LLM UI smells and how to avoid them (8.3s)
+[12:29:41]   [19/21] 4★ Plato's Key-a rotation and a global scale let an LLM use other's repre (7.7s)
+[12:29:49]   [20/21] 4★ Claude Coke: Would Al agents buy cocaine from the dark web? (8.4s)
+[12:30:05]   [21/21] 3★ I gave Claude a $100 drone and some instructions (16.3s)
+[12:30:06] Digest updated: /Users/pranavwankhedkar/new_code/ai-news-alert/digest.html
+[12:57:40] Fetching 16 feeds…
+[12:57:58]   ! r/LocalLLaMA: HTTP Error 429: Too Many Requests
+[12:57:58]   ! r/MachineLearning: HTTP Error 429: Too Many Requests
+[12:57:58] 31 items fetched, 21 new.
+[12:58:07]   [1/21] 3★ Post-quantum SSH on the Hub (9.0s)
+[12:58:34]   [2/21] 3★ The LLM CLI tool with reasoning, OpenAI endpoints, and integration wit (26.4s)
+[12:59:03]   [3/21] 3★ Instinct and DoorDash team up for agent-led deliveries (28.9s)
+[12:59:23]   [4/21] 3★ A web app for running live transcription through Cohere Transcribe 2 (20.2s)
+[13:15:39]   [5/21] 4★ Nvidia’s secret deal with Beijing regulators helped Chinese AI labs ca (976.0s)
+[13:18:28]   [6/21] 3★ Nvidia, Microsoft, and OpenAI team up to connect AI agents (168.7s)
+[13:28:24]   [7/21] 3★ Suno wants to redefine what counts as AI-generated music with new labe (596.8s)
+[13:36:08]   [8/21] 3★ Iran claims it captured US drone boat that rescued F-16 pilot near Str (463.2s)
+[13:36:12]   [9/21] 3★ NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a St (4.0s)
+[13:42:54]   [10/21] 3★ AI’s cryptography scare exposed a communication problem that isn’t goi (402.6s)
+[13:43:02]   [11/21] 3★ Join Google and Kaggle’s new AI Evaluation Intensive (8.2s)
+[14:00:31]   [12/21] 3★ Paradox admits to AI-assisted writing after Crusader Kings 3 fans get  (1048.8s)
+[14:29:25]   [13/21] 4★ OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid  (1734.0s)
+[14:29:56]   [14/21] 3★ Tidal is getting rid of 29 million AI songs nobody asked for (30.6s)
+[14:31:27]   [15/21] 4★ Tesla, SpaceX call off merger over disagreements on valuation (90.8s)
+[14:32:48]   [16/21] 4★ Cohere updates its open source transcription model, launches a nano ve (81.8s)
+[14:50:16]   [17/21] 3★ QIZ Security raises $19M Series A, promising better encryption in a ti (1047.8s)
+[14:53:25]   [18/21] 3★ OpenAI’s chief scientist: “We must establish a stopping point” (189.2s)
+[15:10:00]   [19/21] 3★ What AI math is like: a look into the sub-n-log-n multiplication algor (994.5s)
+[15:25:45]   [20/21] 2★ datasette-llm 0.3a0 (945.5s)
+[15:30:52]   [21/21] 4★ Harness Adapters for All, Now! (306.8s)
+[15:30:53] Digest updated: /Users/pranavwankhedkar/new_code/ai-news-alert/digest.html
+[11:11:46] Fetching 16 feeds…
+[11:11:57]   ! r/LocalLLaMA: HTTP Error 429: Too Many Requests
+[11:11:57]   ! r/MachineLearning: HTTP Error 429: Too Many Requests
+[11:11:57] 56 items fetched, 53 new.
+[11:12:07]   [1/53] 1★ Is your son an open source AI hacker? (9.3s)
+[11:12:10]   [2/53] 4★ Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Repre (2.9s)
+[11:12:12]   [3/53] 3★ ChEBI2Logic: Natural Language to Logic Translation for Chemical Classi (2.9s)
+[11:12:15]   [4/53] 3★ Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audi (2.9s)
+[11:12:18]   [5/53] 3★ ChronoRAG-G: Slot-Grounded Temporal Evidence Resolution With Ordered O (3.2s)
+[11:12:22]   [6/53] 3★ A List a Model May Read Is Not a Lookup: In-Context Tool Registries Fi (3.9s)
+[11:12:26]   [7/53] 3★ Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switche (3.6s)
+[11:12:31]   [8/53] 3★ US govt and frontier AI labs plotting to kill off open-weight AI model (5.6s)
+[11:12:37]   [9/53] 3★ Research Shaping the Future of AI: Microsoft at NeurIPS 2026 (5.5s)
+[11:12:41]   [10/53] 3★ Nvidia’s stock gives back its Huang bump entirely (4.1s)
+[11:12:47]   [11/53] 3★ Artex: AI autonomous penetration testing system (5.7s)
+[11:12:50]   [12/53] 3★ The HomeView’s first big update lets you chat with AI assistants like  (3.2s)
+[11:12:54]   [13/53] 4★ Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems t (4.4s)
+[11:13:01]   [14/53] 4★ Here is Jensen Huang’s plan to stop Nvidia chip diversion (6.9s)
+[11:13:08]   [15/53] 3★ Google engineer resigns over ‘reckless pace of AI development’ (6.4s)
+[11:13:13]   [16/53] 3★ Amazon will release mobile AI gadgets in 2027. Customers “want it,” Pa (5.8s)
+[11:13:18]   [17/53] 4★ Google’s new Gemini transcription models are built right into the app (4.0s)
+[11:13:24]   [18/53] 4★ The Open Data Behind Nemotron Models (6.3s)
+[11:13:33]   [19/53] 4★ Two House bills target open-weight AI with KYC checks and weight-relea (9.2s)
+[11:13:39]   [20/53] 3★ Gemini in Chrome can now automatically apply saved AI skills (6.0s)
+[11:13:46]   [21/53] 3★ I wore Google’s trendy new AI glasses for a week (7.4s)
+[11:13:51]   [22/53] 3★ Cryptography for normies (4.8s)
+[11:13:57]   [23/53] 4★ Gemini Notebook upgrade promises 93% fewer hallucinations (6.3s)
+[11:14:05]   [24/53] 4★ Gemini Transcribe 1 (7.5s)
+[11:14:14]   [25/53] 4★ Accurate, robust transcription for real-world audio (8.8s)
+[11:14:18]   [26/53] 3★ Search Live adds new visual responses for your voice conversations. (4.3s)
+[11:14:23]   [27/53] 3★ Playground is expanding to more countries and languages around the wor (5.1s)
+[11:14:27]   [28/53] 3★ New updates to SynthID Detector (3.7s)
+[11:14:32]   [29/53] 3★ Instinct brings its AI agent to Google Messages with RCS support (5.2s)
+[11:14:36]   [30/53] 3★ Muse now integrates with Adobe, HubSpot, and more business platforms (4.3s)
+[11:14:45]   [31/53] 3★ Our work with the Farm Bureau to support U.S. farmers (9.0s)
+[11:14:53]   [32/53] 3★ Meet the man who designed Anthropic’s wild corporate structure (7.3s)
+[11:15:02]   [33/53] 3★ Sunflower’s AI email app is designed to make your inbox a calmer place (9.3s)
+[11:15:09]   [34/53] 4★ Training the next Olmo with Google Cloud TPUs (7.3s)
+[11:15:16]   [35/53] 3★ Investing in San Francisco (6.4s)
+[11:15:23]   [36/53] 4★ Nscale’s Anthropic data center on hold as Nvidia’s austerity bites (7.5s)
+[11:15:32]   [37/53] 3★ Honoring human rights defenders (9.2s)
+[11:15:38]   [38/53] 4★ AlphaFold Kinome: Mapping the internal wiring of the cell (5.3s)
+[11:15:41]   [39/53] 2★ Additional privacy information for Australian users (3.7s)
+[11:15:48]   [40/53] 4★ QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, fr (6.5s)
+[11:15:56]   [41/53] 3★ Unbricking six Google WiFi pucks for $7, by rubberducking Claude past  (8.2s)
+[11:16:03]   [42/53] 4★ Reconstructing molecular structures with AI (7.0s)
+[11:16:09]   [43/53] 4★ Quoting Claude Model 4 (5.7s)
+[11:16:16]   [44/53] 4★ Open, Standardized Reporting for the EU AI Office’s Harmful Manipulati (7.4s)
+[11:16:25]   [45/53] 3★ Accelerating Color’s beta development with open models (9.2s)
+[11:16:33]   [46/53] 4★ Phonon TTS now speaks 15 languages (7.3s)
+[11:16:39]   [47/53] 3★ Running local LLMs like Qwen inside Datasette to analyze data and buil (6.6s)
+[11:16:47]   [48/53] 3★ OpenAI says ChatGPT has new interventions for conversations involving  (7.7s)
+[11:16:52]   [49/53] 2★ datasette-llama-server-mac 1.1.1a0 (5.1s)
+[11:16:57]   [50/53] 3★ datasette-llama-server 0.1a0 (5.2s)
+[11:17:03]   [51/53] 3★ Try your Google AI Ultra plan in eligible coding agents (5.4s)
+[11:17:12]   [52/53] 4★ Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chi (9.4s)
+[11:17:21]   [53/53] 3★ What You Can Build in 24 Hours with Small Language Models on a Lenovo  (8.6s)
+[11:17:21] Digest updated: /Users/pranavwankhedkar/new_code/ai-news-alert/digest.html

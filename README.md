@@ -2,7 +2,7 @@
 
 A personal AI news feed. It pulls AI-related posts from 16 sources (OpenAI, DeepMind, Google AI, Hugging Face,
 NVIDIA, Microsoft Research, TechCrunch, The Verge, MIT Tech Review, Ars Technica, Simon Willison,
-Hacker News, r/LocalLLaMA, r/MachineLearning, and arXiv), summarizes each new item with **local Ollama `gemma4:12b`**,
+Hacker News, r/LocalLLaMA, r/MachineLearning, and arXiv), summarizes each new item with **local Ollama `gemma4:26b`**,
 rates it 1–5 for importance, then:
 
 - sends a **macOS notification** for each important item (importance ≥ 4) plus a roll-up count,
