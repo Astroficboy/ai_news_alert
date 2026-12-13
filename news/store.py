@@ -17,6 +17,13 @@ CREATE TABLE IF NOT EXISTS items (
 CREATE INDEX IF NOT EXISTS idx_title_key ON items(title_key);
 CREATE INDEX IF NOT EXISTS idx_published ON items(published);
 CREATE TABLE IF NOT EXISTS meta (key TEXT PRIMARY KEY, value TEXT);
+CREATE TABLE IF NOT EXISTS linkedin_drafts (
+    item_id TEXT PRIMARY KEY,
+    created TEXT NOT NULL,
+    draft TEXT NOT NULL,
+    source_url TEXT NOT NULL,
+    title TEXT NOT NULL DEFAULT ''
+);
 """
 
 # Columns added after the first release; created on open if missing.
@@ -43,6 +50,13 @@ class Store:
         for col, decl in MIGRATIONS.items():
             if col not in cols:
                 self.db.execute(f"ALTER TABLE items ADD COLUMN {col} {decl}")
+        draft_cols = {r["name"] for r in self.db.execute("PRAGMA table_info(linkedin_drafts)")}
+        if "title" not in draft_cols:
+            self.db.execute("ALTER TABLE linkedin_drafts ADD COLUMN title TEXT NOT NULL DEFAULT ''")
+        self.db.execute(
+            "UPDATE linkedin_drafts SET title=(SELECT title FROM items WHERE items.id=linkedin_drafts.item_id)"
+            " WHERE title=''"
+        )
         self.db.commit()
 
     def close(self):
@@ -126,3 +140,25 @@ class Store:
             " ORDER BY published DESC",
             (since_iso, min_importance),
         ).fetchall()
+
+    def linkedin_candidates(self, since_iso):
+        return self.db.execute(
+            "SELECT i.* FROM items i LEFT JOIN linkedin_drafts d ON d.item_id=i.id "
+            "WHERE i.summary IS NOT NULL AND i.importance >= 4 AND i.published >= ? AND d.item_id IS NULL "
+            "ORDER BY i.importance DESC, i.published DESC",
+            (since_iso,),
+        ).fetchall()
+
+    def save_linkedin_draft(self, item_id, draft, source_url, title):
+        self.db.execute(
+            "INSERT INTO linkedin_drafts (item_id, created, draft, source_url, title) VALUES (?, ?, ?, ?, ?)",
+            (item_id, datetime.now(timezone.utc).isoformat(), draft, source_url, title),
+        )
+        self.db.commit()
+
+    def linkedin_draft_titles(self):
+        return [
+            row["title"] for row in self.db.execute(
+                "SELECT title FROM linkedin_drafts WHERE title != ''"
+            )
+        ]

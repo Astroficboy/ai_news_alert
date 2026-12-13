@@ -4,6 +4,8 @@
 #   ./schedule.sh uninstall
 #   ./schedule.sh ui-install          keep the reader app running at http://localhost:8790
 #   ./schedule.sh ui-uninstall
+#   ./schedule.sh linkedin-install [hour]  create a local LinkedIn draft daily (default 8:00)
+#   ./schedule.sh linkedin-uninstall
 set -e
 DIR="$(cd "$(dirname "$0")" && pwd)"
 AGENTS="$HOME/Library/LaunchAgents"
@@ -51,5 +53,17 @@ case "${1:-install}" in
     echo "Installed: reader app always running at http://localhost:8790. Log: $DIR/data/ainews-ui.log"
     ;;
   ui-uninstall) remove "com.$USER.ainews-ui" ;;
-  *) echo "usage: $0 install [minutes] | uninstall | ui-install | ui-uninstall"; exit 1 ;;
+  linkedin-install)
+    HOUR=${2:-8}
+    if [[ "$HOUR" != <-> ]] || (( 10#$HOUR > 23 )); then
+      echo "hour must be an integer from 0 to 23"
+      exit 1
+    fi
+    HOUR=$(( 10#$HOUR ))
+    write_plist "com.$USER.ainews-linkedin" "<key>StartCalendarInterval</key><dict><key>Hour</key><integer>$HOUR</integer><key>Minute</key><integer>0</integer></dict>" \
+      "$DIR/run.sh" linkedin-draft
+    echo "Installed: local LinkedIn draft daily at $HOUR:00. Log: $DIR/data/ainews-linkedin.log"
+    ;;
+  linkedin-uninstall) remove "com.$USER.ainews-linkedin" ;;
+  *) echo "usage: $0 install [minutes] | uninstall | ui-install | ui-uninstall | linkedin-install [hour] | linkedin-uninstall"; exit 1 ;;
 esac

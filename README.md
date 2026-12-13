@@ -19,12 +19,19 @@ Uses only the Python standard library, so there's nothing to install apart from 
 ./run.sh ui           # open the reader app at http://localhost:8790
 ./run.sh open         # open the static digest.html
 ./schedule.sh install 360  # run in the background every 6 hours (launchd)
+./run.sh linkedin-draft    # generate one local, review-only LinkedIn draft
+./schedule.sh linkedin-install 8  # generate a draft every day at 08:00 (launchd)
+./schedule.sh linkedin-uninstall
 ./schedule.sh uninstall
 ./schedule.sh ui-install     # keep the reader app always running (starts at login)
 ./schedule.sh ui-uninstall
 ```
 
 Ollama has to be running (`ollama serve`, or the Ollama app).
+LinkedIn drafts first refresh the news feed, then use the configured local Ollama model. They are saved to
+`data/linkedin-draft.txt` and are never published or sent externally. The daily launchd task uses the computer's
+local time; story URLs are fetched from their original sources for grounding, and previously drafted stories
+and near-identical headlines are excluded.
 
 ## Reader app (`./run.sh ui`)
 

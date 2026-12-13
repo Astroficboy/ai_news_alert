@@ -5,6 +5,7 @@ Usage:
   python3 ainews.py run [--no-notify] [--limit N]   fetch, summarize, notify, rebuild digest
   python3 ainews.py list [--hours 24] [--min 3]    print recent summaries in the terminal
   python3 ainews.py ui [--no-browser]              start the local web UI (http://localhost:8790)
+  python3 ainews.py linkedin-draft                 write a local, review-only LinkedIn draft
   python3 ainews.py open                           open the static HTML digest
 """
 import argparse
@@ -16,7 +17,7 @@ import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from news import digest, feeds, server
+from news import digest, feeds, linkedin, server
 from news.notify import notify
 from news.store import Store
 from news.summarize import Summarizer, check_ollama
@@ -85,7 +86,8 @@ def cmd_run(cfg, store, args):
         ui_url = f"http://localhost:{cfg['ui_port']}/"
         notify("AI News", f"{len(fresh)} new AI updates, {len(important)} important.",
                open_url=ui_url if server.is_serving(cfg["ui_port"]) else DIGEST.as_uri())
-    store.mark_notified([r["id"] for r in fresh])
+    if not args.no_notify or getattr(args, "mark_notified", True):
+        store.mark_notified([r["id"] for r in fresh])
 
     since = (datetime.now(timezone.utc) - timedelta(days=cfg["digest_days"])).isoformat()
     digest.render(store.recent(since), DIGEST, cfg["digest_days"])
@@ -108,6 +110,21 @@ def cmd_list(cfg, store, args):
     return 0
 
 
+def cmd_linkedin_draft(cfg, store):
+    log("Refreshing stories before drafting…")
+    update_args = argparse.Namespace(
+        no_notify=True, mark_notified=False, limit=cfg["max_summaries_per_run"]
+    )
+    update_status = cmd_run(cfg, store, update_args)
+    if update_status:
+        return update_status
+    path, draft, source_url = linkedin.create_draft(cfg, store, ROOT)
+    log(f"LinkedIn draft saved locally: {path}")
+    print(f"\n{draft}\n\nSource: {source_url}")
+    notify("LinkedIn draft ready", f"Saved locally to {path}")
+    return 0
+
+
 def main():
     p = argparse.ArgumentParser(description="Personal AI news alerts with local Ollama summaries")
     sub = p.add_subparsers(dest="cmd")
@@ -119,6 +136,7 @@ def main():
     l.add_argument("--min", type=int, default=3, help="minimum importance (1-5)")
     u = sub.add_parser("ui")
     u.add_argument("--no-browser", action="store_true")
+    sub.add_parser("linkedin-draft")
     sub.add_parser("open")
     args = p.parse_args()
 
@@ -130,6 +148,8 @@ def main():
     if args.cmd == "ui":
         store.close()
         return server.serve(ROOT, cfg, open_browser=not args.no_browser)
+    if args.cmd == "linkedin-draft":
+        return cmd_linkedin_draft(cfg, store)
     if args.cmd == "open":
         if not DIGEST.exists():
             print("No digest yet. Run: python3 ainews.py run")

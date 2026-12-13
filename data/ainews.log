@@ -750,3 +750,25 @@
 [11:17:12]   [52/53] 4★ Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chi (9.4s)
 [11:17:21]   [53/53] 3★ What You Can Build in 24 Hours with Small Language Models on a Lenovo  (8.6s)
 [11:17:21] Digest updated: /Users/pranavwankhedkar/new_code/ai-news-alert/digest.html
+[09:09:40] Fetching 16 feeds…
+[09:09:47]   ! Hacker News: HTTP Error 502: Bad Gateway
+[09:09:47]   ! r/LocalLLaMA: HTTP Error 429: Too Many Requests
+[09:09:47]   ! r/MachineLearning: HTTP Error 429: Too Many Requests
+[09:09:47] 16 items fetched, 16 new.
+[09:10:05]   [1/16] 2★ datasette-auth-atproto 0.1 (18.1s)
+[09:10:21]   [2/16] 3★ Google may have paused its work with data labeling startup Mercor (15.8s)
+[09:10:34]   [3/16] 3★ Researchers derailed AI cyberattacks with video games (13.5s)
+[09:10:51]   [4/16] 4★ Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in f (16.3s)
+[09:11:05]   [5/16] 4★ OpenAI reportedly sees major revenue slowdown (13.8s)
+[09:11:24]   [6/16] 3★ OpenAI’s new water and power numbers are missing the big picture (19.0s)
+[09:11:41]   [7/16] 3★ Zoox co-founder’s newest project is a shape-shifting delivery robot (17.5s)
+[09:14:39]   [8/16] 3★ Adding GraphQL support to Datasette, and assembling queries with Datas (178.3s)
+[09:14:41]   [9/16] 4★ Google’s SynthID Detector is checking for C2PA metadata now (1.8s)
+[09:14:45]   [10/16] 5★ GPT-6.3 Astra (3.9s)
+[09:22:51]   [11/16] 1★ AI fan films have none of their low-budget predecessors’ human charm (486.4s)
+[09:22:53]   [12/16] 2★ datasette-graphql 3.2a0 (2.2s)
+[09:22:57]   [13/16] 5★ OpenAI says GPT-6.3 Astra now natively understands video and audio (3.1s)
+[09:23:02]   [14/16] 2★ SpaceX is building a 64-foot wall around its data center. Will it stop (5.5s)
+[09:23:06]   [15/16] 5★ Introducing GPT‑6.3 Astra (4.0s)
+[09:24:16]   [16/16] 3★ Why dim software factories are the way forward (70.2s)
+[09:24:17] Digest updated: /Users/pranavwankhedkar/new_code/ai-news-alert/digest.html
