@@ -8,16 +8,16 @@
 <style>
 :root{
   --bg:#f5f4f0;--panel:#fff;--panel-2:#faf9f6;--text:#1b1b1f;--muted:#66656d;--faint:#9b9aa2;--line:#e5e3dd;
-  --accent:#4c5fd5;--accent-soft:#eceffd;--hot:#e2580b;--hot-soft:#fff2e8;--ok:#1f9d55;
+  --accent:#4c5fd5;--accent-soft:#eceffd;--hot:#e2580b;--hot-soft:#fff2e8;--ok:#1f9d55;--danger:#b42318;--danger-soft:#fef3f2;
   --shadow:0 1px 2px rgba(20,20,30,.04),0 6px 20px rgba(20,20,30,.05);--radius:14px;
   color-scheme:light;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --bg:#0e0e11;--panel:#17171b;--panel-2:#1c1c21;--text:#ececf1;--muted:#a3a3ad;--faint:#6f6f79;--line:#2a2a31;
-  --accent:#8d9cff;--accent-soft:#22264a;--hot:#ff8d4f;--hot-soft:#2b1c13;--ok:#4ade80;--shadow:none;color-scheme:dark}}
+  --accent:#8d9cff;--accent-soft:#22264a;--hot:#ff8d4f;--hot-soft:#2b1c13;--ok:#4ade80;--danger:#ff8a80;--danger-soft:#3d1c1c;--shadow:none;color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#0e0e11;--panel:#17171b;--panel-2:#1c1c21;--text:#ececf1;--muted:#a3a3ad;--faint:#6f6f79;--line:#2a2a31;
-  --accent:#8d9cff;--accent-soft:#22264a;--hot:#ff8d4f;--hot-soft:#2b1c13;--ok:#4ade80;--shadow:none;color-scheme:dark}
+  --accent:#8d9cff;--accent-soft:#22264a;--hot:#ff8d4f;--hot-soft:#2b1c13;--ok:#4ade80;--danger:#ff8a80;--danger-soft:#3d1c1c;--shadow:none;color-scheme:dark}
 *{box-sizing:border-box}
 html,body{margin:0}
 body{background:var(--bg);color:var(--text);font:15px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Inter","Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
@@ -120,6 +120,20 @@ h2.sec .link{font-size:12.5px;text-transform:none;letter-spacing:0;color:var(--a
 
 .empty{text-align:center;padding:70px 20px;color:var(--muted);background:var(--panel);border:1px dashed var(--line);border-radius:var(--radius)}
 .empty b{display:block;color:var(--text);font-size:17px;margin-bottom:4px}
+.linkedin-drafts{display:grid;gap:14px}
+.linkedin-draft{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow)}
+.linkedin-draft.pending{border-color:color-mix(in srgb,var(--danger) 65%,var(--line));border-left:4px solid var(--danger)}
+.linkedin-draft-head,.linkedin-draft-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.linkedin-draft h3{margin:2px 0 0;font-size:16px;line-height:1.35}
+.draft-status{font-size:11.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:2px 8px;border-radius:999px}
+.draft-status.pending{color:var(--danger);background:var(--danger-soft)}
+.draft-status.reviewed{color:var(--ok);background:color-mix(in srgb,var(--ok) 13%,transparent)}
+.draft-copy{white-space:pre-wrap;overflow-wrap:anywhere;margin:14px 0;font:inherit;color:var(--text)}
+.draft-source{font-size:13px;color:var(--muted)}
+.draft-source a{color:var(--accent)}
+.draft-review{padding:7px 11px;border:1px solid var(--line);border-radius:9px;background:var(--panel-2);font-size:13px;font-weight:600}
+.draft-review:hover{border-color:var(--accent);color:var(--accent)}
+.nav .n.pending-count{color:var(--danger);font-weight:750}
 .foot{margin-top:30px;font-size:12px;color:var(--faint);display:flex;gap:14px;flex-wrap:wrap}
 .foot kbd{font:11px ui-monospace,monospace;border:1px solid var(--line);border-radius:4px;padding:0 4px;margin-right:3px}
 .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--text);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:14px;font-weight:550;transition:.25s;pointer-events:none;z-index:10;box-shadow:0 8px 30px rgba(0,0,0,.2)}
@@ -182,6 +196,7 @@ const VIEWS = [
   ["top", "Top stories", '<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>'],
   ["all", "All stories", '<path d="M4 6h16M4 12h16M4 18h10"/>'],
   ["saved", "Saved", '<path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2-5.5-2.9-5.5 2.9 1-6.2L3 9.6l6.2-.9z"/>'],
+  ["linkedin", "LinkedIn drafts", '<path d="M5 4h14v16H5z"/><path d="M8 10v7m0-10v.01M12 17v-7m0 3a3 3 0 0 1 6 0v4"/>'],
 ];
 const ICON = {
   star: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2-5.5-2.9-5.5 2.9 1-6.2L3 9.6l6.2-.9z"/></svg>',
@@ -190,8 +205,9 @@ const ICON = {
 };
 
 const S = {
-  items: [], view: store.get("view", "inbox"), days: store.get("days", 3), cat: null, source: null, q: "",
+  items: [], drafts: [], view: store.get("view", "inbox"), days: store.get("days", 3), cat: null, source: null, q: "",
   focus: -1, order: [], keep: new Set(), lastRun: undefined, running: false, loaded: false,
+  draftsLoaded: false, draftsError: false,
 };
 
 const hue = s => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 360, 7);
@@ -212,6 +228,7 @@ const inRange = it => Date.now() - new Date(it.published) <= S.days * 86400000;
 const byId = id => S.items.find(i => i.id === id);
 
 function inView(it, view = S.view) {
+  if (view === "linkedin") return false;
   if (view === "saved") return it.is_saved;
   if (!inRange(it)) return false;
   if (view === "inbox") return !it.is_read || S.keep.has(it.id);
@@ -229,12 +246,16 @@ function matches(it) {
 }
 
 function renderSide() {
-  const count = v => S.items.filter(i => inView(i, v) && (v !== "inbox" || !i.is_read)).length;
+  const count = v => v === "linkedin"
+    ? S.drafts.filter(d => !d.reviewed_at).length
+    : S.items.filter(i => inView(i, v) && (v !== "inbox" || !i.is_read)).length;
   const base = S.items.filter(i => inView(i));
   const tally = key => Object.entries(base.reduce((a, i) => (a[i[key]] = (a[i[key]] || 0) + 1, a), {})).sort((a, b) => b[1] - a[1]);
   let h = '<div class="side-h">Views</div>';
-  for (const [v, label, path] of VIEWS)
-    h += `<button class="nav ${S.view === v ? "on" : ""}" data-view="${v}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">${path}</svg>${label}<span class="n">${count(v) || ""}</span></button>`;
+  for (const [v, label, path] of VIEWS) {
+    const n = count(v);
+    h += `<button class="nav ${S.view === v ? "on" : ""}" data-view="${v}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">${path}</svg>${label}<span class="n ${v === "linkedin" && n ? "pending-count" : ""}">${n || ""}</span></button>`;
+  }
   h += '<div class="side-h">Categories</div>';
   for (const [c, n] of tally("category"))
     h += `<button class="nav ${S.cat === c ? "on" : ""}" data-cat="${esc(c)}"><span class="sw" style="background:${CAT[c] || CAT.Other}"></span>${esc(c)}<span class="n">${n}</span></button>`;
@@ -245,6 +266,23 @@ function renderSide() {
 }
 
 function impBars(n) { return `<span class="imp" title="Importance ${n}/5">${[1,2,3,4,5].map(i => `<i class="${i <= n ? "on" : ""}"></i>`).join("")}</span>`; }
+
+function linkedinDraftHTML(d) {
+  const reviewed = Boolean(d.reviewed_at);
+  const ageDays = Math.floor((Date.now() - new Date(d.created)) / 86400000);
+  const status = reviewed ? "Reviewed" : ageDays > 0 ? `Overdue · ${ageDays}d` : "Needs review";
+  const post = String(d.draft || "").replace(/\n*Source:\s*https?:\/\/\S+\s*$/, "").trim();
+  return `<article class="linkedin-draft ${reviewed ? "reviewed" : "pending"}">
+    <div class="linkedin-draft-head">
+      <div><div class="meta"><time title="${esc(new Date(d.created).toLocaleString())}">${ago(d.created)}</time>
+        <span class="draft-status ${reviewed ? "reviewed" : "pending"}">${status}</span></div>
+        <h3>${esc(d.title)}</h3></div>
+      <button class="draft-review" data-draft-id="${esc(d.item_id)}" data-reviewed="${reviewed}">${reviewed ? "Mark pending" : "Mark reviewed"}</button>
+    </div>
+    <pre class="draft-copy">${esc(post)}</pre>
+    <div class="linkedin-draft-foot"><span class="draft-source">Source: <a href="${esc(d.source_url)}" target="_blank" rel="noopener">Open original article</a></span></div>
+  </article>`;
+}
 
 function storyHTML(it, cls) {
   const c = CAT[it.category] || CAT.Other;
@@ -268,11 +306,32 @@ function storyHTML(it, cls) {
 function render() {
   renderSide();
   document.querySelectorAll("#range button").forEach(b => b.classList.toggle("on", +b.dataset.d === S.days));
+  $("#range").hidden = S.view === "linkedin";
   const pills = [];
   if (S.cat) pills.push(["cat", S.cat]);
   if (S.source) pills.push(["source", S.source]);
   if (S.q) pills.push(["q", `“${S.q}”`]);
   $("#filters").innerHTML = pills.map(([k, v]) => `<span class="pill">${esc(v)}<button data-clear="${k}" title="Clear">${ICON.x}</button></span>`).join("");
+
+  if (S.view === "linkedin") {
+    $("#filters").innerHTML = "";
+    S.order = [];
+    if (!S.draftsLoaded) {
+      $("#content").innerHTML = '<div class="skeleton"></div><div class="skeleton"></div>';
+      return;
+    }
+    if (S.draftsError) {
+      $("#content").innerHTML = '<div class="empty"><b>Couldn’t load LinkedIn drafts</b>Check that the local AI News server is running, then try again.</div>';
+      return;
+    }
+    const pending = S.drafts.filter(d => !d.reviewed_at).length;
+    let html = `<h2 class="sec">LinkedIn drafts <span class="rule"></span><span class="link">${pending ? `${pending} need review` : "All reviewed"}</span></h2>`;
+    html += S.drafts.length
+      ? `<div class="linkedin-drafts">${S.drafts.map(linkedinDraftHTML).join("")}</div>`
+      : '<div class="empty"><b>No LinkedIn drafts yet</b>New daily drafts will appear here for review.</div>';
+    $("#content").innerHTML = html;
+    return;
+  }
 
   if (!S.loaded) return;
   const items = S.items.filter(i => inView(i) && matches(i));
@@ -349,6 +408,28 @@ async function loadItems(announce = false) {
   render();
 }
 
+async function loadDrafts() {
+  try {
+    S.drafts = await api("/api/linkedin-drafts");
+    S.draftsError = false;
+  } catch {
+    S.draftsError = true;
+  }
+  S.draftsLoaded = true;
+  render();
+}
+
+async function setDraftReviewed(id, reviewed) {
+  try {
+    await api(`/api/linkedin-drafts/${id}/reviewed`, {reviewed});
+    const draft = S.drafts.find(d => d.item_id === id);
+    if (draft) draft.reviewed_at = reviewed ? new Date().toISOString() : null;
+    render();
+  } catch {
+    toast("Couldn't update the LinkedIn draft review status.");
+  }
+}
+
 function progressLabel(log) {
   for (let i = log.length - 1; i >= 0; i--) {
     const m = log[i].match(/\[(\d+)\/(\d+)\]/);
@@ -379,6 +460,7 @@ async function pollStatus() {
   if (S.lastRun !== undefined && st.last_run !== S.lastRun) await loadItems(true);
   else if (wasRunning && !st.running) await loadItems(true);
   S.lastRun = st.last_run;
+  if (S.view === "linkedin") await loadDrafts();
   pollTimer = setTimeout(pollStatus, st.running ? 1500 : 60000);
 }
 
@@ -405,7 +487,10 @@ let qTimer;
 $("#q").oninput = e => { clearTimeout(qTimer); qTimer = setTimeout(() => { S.q = e.target.value.trim(); S.focus = -1; render(); }, 120); };
 $("#side").onclick = e => {
   const b = e.target.closest(".nav"); if (!b) return;
-  if (b.dataset.view) { S.view = b.dataset.view; store.set("view", S.view); S.keep.clear(); }
+  if (b.dataset.view) {
+    S.view = b.dataset.view; store.set("view", S.view); S.keep.clear();
+    if (S.view === "linkedin") loadDrafts();
+  }
   if (b.dataset.cat !== undefined) S.cat = S.cat === b.dataset.cat ? null : b.dataset.cat;
   if (b.dataset.source !== undefined) S.source = S.source === b.dataset.source ? null : b.dataset.source;
   S.focus = -1; render(); scrollTo({top: 0});
@@ -416,6 +501,12 @@ $("#filters").onclick = e => {
   render();
 };
 $("#content").onclick = e => {
+  const draftButton = e.target.closest("[data-draft-id]");
+  if (draftButton) {
+    setDraftReviewed(draftButton.dataset.draftId, draftButton.dataset.reviewed !== "true");
+    return;
+  }
+  if (S.view === "linkedin") return;
   if (e.target.id === "mark-all") {
     const ids = S.items.filter(i => inView(i) && matches(i) && !i.is_read).map(i => i.id);
     S.keep.clear(); setFlag(ids, "read", true); toast(`Marked ${ids.length} as read`); return;
@@ -451,6 +542,7 @@ const savedTheme = store.get("theme", null);
 if (savedTheme) document.documentElement.dataset.theme = savedTheme;
 render();
 loadItems().then(pollStatus).catch(() => { $("#content").innerHTML = '<div class="empty"><b>Can\'t load stories</b>Start the server with <code>./run.sh ui</code></div>'; pollStatus(); });
+loadDrafts();
 </script>
 </body>
 </html>

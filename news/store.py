@@ -22,7 +22,8 @@ CREATE TABLE IF NOT EXISTS linkedin_drafts (
     created TEXT NOT NULL,
     draft TEXT NOT NULL,
     source_url TEXT NOT NULL,
-    title TEXT NOT NULL DEFAULT ''
+    title TEXT NOT NULL DEFAULT '',
+    reviewed_at TEXT
 );
 """
 
@@ -53,6 +54,8 @@ class Store:
         draft_cols = {r["name"] for r in self.db.execute("PRAGMA table_info(linkedin_drafts)")}
         if "title" not in draft_cols:
             self.db.execute("ALTER TABLE linkedin_drafts ADD COLUMN title TEXT NOT NULL DEFAULT ''")
+        if "reviewed_at" not in draft_cols:
+            self.db.execute("ALTER TABLE linkedin_drafts ADD COLUMN reviewed_at TEXT")
         self.db.execute(
             "UPDATE linkedin_drafts SET title=(SELECT title FROM items WHERE items.id=linkedin_drafts.item_id)"
             " WHERE title=''"
@@ -162,3 +165,20 @@ class Store:
                 "SELECT title FROM linkedin_drafts WHERE title != ''"
             )
         ]
+
+    def linkedin_drafts(self):
+        return [
+            dict(row) for row in self.db.execute(
+                "SELECT item_id, created, draft, source_url, title, reviewed_at "
+                "FROM linkedin_drafts ORDER BY created DESC"
+            )
+        ]
+
+    def set_linkedin_reviewed(self, item_id, reviewed):
+        reviewed_at = datetime.now(timezone.utc).isoformat() if reviewed else None
+        cursor = self.db.execute(
+            "UPDATE linkedin_drafts SET reviewed_at=? WHERE item_id=?",
+            (reviewed_at, item_id),
+        )
+        self.db.commit()
+        return cursor.rowcount > 0

@@ -37,7 +37,9 @@ and near-identical headlines are excluded.
 
 A local web app, served by Python's built-in server on 127.0.0.1 only:
 - **Inbox** shows unread stories; opening a story marks it read. There are also **Top stories** (importance 4+),
-  **All stories** and **Saved**.
+  **All stories**, **Saved**, and **LinkedIn drafts**.
+- The LinkedIn drafts tab keeps every generated post until reviewed; unreviewed posts stay red and accumulate,
+  while the sidebar count shows how many still need review.
 - Filter by category or source from the sidebar, search everything, and pick a 24h, 3d or 7d range.
 - **Refresh** runs an update right away and shows live progress ("Summarizing 3 of 12…"). The page also picks up the
   scheduled runs on its own.
@@ -49,7 +51,7 @@ A local web app, served by Python's built-in server on 127.0.0.1 only:
 | File | Role |
 |---|---|
 | `news/feeds.py` | Parallel RSS/Atom fetch and parse, keyword filter for mixed-topic feeds, article text extraction |
-| `news/store.py` | SQLite (`data/news.db`): dedupes by URL and by normalized title, tracks summaries and notifications |
+| `news/store.py` | SQLite (`data/news.db`): stories, summaries, LinkedIn draft history, and review state |
 | `news/summarize.py` | Ollama `/api/chat` with a JSON schema → `summary`, `importance`, `category`, `tags` |
 | `news/notify.py` | macOS notifications (`terminal-notifier` if installed, else `osascript`) |
 | `news/digest.py` | Renders `digest.html` |

@@ -114,6 +114,8 @@ def make_handler(root, cfg, runner):
                     days = max(1, min(30, int(parse_qs(query).get("days", ["3"])[0])))
                     since = (datetime.now(timezone.utc) - timedelta(days=days)).isoformat()
                     return self._json(store.ui_items(since))
+                if path == "/api/linkedin-drafts":
+                    return self._json(store.linkedin_drafts())
                 if path == "/api/status":
                     return self._json({
                         "running": runner.running or run_in_progress(lock_path),
@@ -135,6 +137,19 @@ def make_handler(root, cfg, runner):
                 if run_in_progress(lock_path) and not runner.running:
                     return self._json({"started": False, "reason": "A scheduled update is already running."})
                 return self._json({"started": runner.start()})
+            m = re.fullmatch(r"/api/linkedin-drafts/([0-9a-f]{40})/reviewed", self.path)
+            if m:
+                body = self._body()
+                reviewed = body.get("reviewed")
+                if not isinstance(reviewed, bool):
+                    return self._json({"error": "'reviewed' must be a boolean."}, 400)
+                store = Store(db_path)
+                try:
+                    if not store.set_linkedin_reviewed(m[1], reviewed):
+                        return self._json({"error": "LinkedIn draft not found."}, 404)
+                finally:
+                    store.close()
+                return self._json({"ok": True})
             m = re.fullmatch(r"/api/(read|saved)", self.path)
             if m:
                 body = self._body()
