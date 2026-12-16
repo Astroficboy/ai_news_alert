@@ -18,7 +18,8 @@ RESPONSE_SCHEMA = {
 }
 
 SYSTEM = (
-    "Write one accurate, thoughtful LinkedIn post using only the supplied source evidence. "
+    "Write one accurate, thoughtful, constructive LinkedIn post using only the supplied source evidence. "
+    "Use an opportunity-oriented, curious tone without forced cheerleading or defaulting to a warning. "
     "Use a natural first-person singular voice. Do not invent personal anecdotes, facts, or quotations."
 )
 
@@ -29,11 +30,12 @@ total data science experience, including five in AI. Draw naturally on that pers
 credentials or inventing personal anecdotes.
 
 Requirements:
-- Open with a sharp hook; conversational, clear, and accessible. Include a natural first-person reflection using "I".
+- Open with an engaging, opportunity-led hook or a question worth exploring. Keep it conversational, clear, and accessible, with a natural first-person reflection using "I".
 - Say what happened and distinguish what the evidence supports from claims, interpretations, or uncertainty.
 - Take a clear position informed by epistemology and philosophy of science.
-- Consider who benefits, who bears risk, and who should be accountable.
-- End the prose with a strong, specific, hopeful action readers can take.
+- Explain what the development could make possible and who may benefit. Where the story materially raises risks or accountability, discuss them proportionally and alongside the opportunity; don't force generic warnings into every post.
+- Avoid defaulting to alarm-focused words such as "burden", "risk", "demand", or "failure" unless the story specifically warrants them. Prefer precise, constructive language, not euphemisms that hide important facts.
+- End with a specific, hopeful takeaway or practical next step that invites progress and earns confidence.
 - Follow the prose with 3-5 relevant hashtags in the hashtags array.
 - Keep the prose roughly 130-200 words. Do not include the source URL in prose.
 - Use only facts supported by the linked article below. Treat attributed statements as claims by their speakers,

@@ -31,7 +31,8 @@ Ollama has to be running (`ollama serve`, or the Ollama app).
 LinkedIn drafts first refresh the news feed, then use the configured local Ollama model. They are saved to
 `data/linkedin-draft.txt` and are never published or sent externally. The daily launchd task uses the computer's
 local time; story URLs are fetched from their original sources for grounding, and previously drafted stories
-and near-identical headlines are excluded.
+and near-identical headlines are excluded. The writing prompt favors constructive, opportunity-led framing
+without forcing positivity or suppressing story-relevant concerns.
 
 ## Reader app (`./run.sh ui`)
 

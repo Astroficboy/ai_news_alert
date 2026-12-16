@@ -1,0 +1,184 @@
+[08:00:01] Refreshing stories before drafting…
+[08:00:01] Fetching 16 feeds…
+[08:00:55]   ! Hacker News: <urlopen error _ssl.c:1064: The handshake operation timed out>
+[08:00:55]   ! r/LocalLLaMA: HTTP Error 429: Too Many Requests
+[08:00:55]   ! r/MachineLearning: HTTP Error 429: Too Many Requests
+[08:00:55] 11 items fetched, 5 new.
+[08:01:17]   [1/5] 4★ GPT-6.3 Astra is a beast at video creation and 3D modeling (21.9s)
+[08:01:19]   [2/5] 4★ In 2027, Apple could launch smart glasses and so many iPhones (1.8s)
+[08:01:26]   [3/5] 3★ Claude users’ biggest request is AI safety (7.6s)
+[08:01:29]   [4/5] 3★ There’s more to the AI viking slop that’s circulating the internet (3.0s)
+[08:01:31]   [5/5] 3★ Researchers found that video games like Tetris can hinder AI cyberatta (2.0s)
+[08:01:31] Digest updated: /Users/pranavwankhedkar/new_code/ai-news-alert/digest.html
+Traceback (most recent call last):
+  File "/Users/pranavwankhedkar/new_code/ai-news-alert/ainews.py", line 165, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/pranavwankhedkar/new_code/ai-news-alert/ainews.py", line 152, in main
+    return cmd_linkedin_draft(cfg, store)
+  File "/Users/pranavwankhedkar/new_code/ai-news-alert/ainews.py", line 121, in cmd_linkedin_draft
+    path, draft, source_url = linkedin.create_draft(cfg, store, ROOT)
+                              ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/Users/pranavwankhedkar/new_code/ai-news-alert/news/linkedin.py", line 120, in create_draft
+    response = _ask_model(
+        cfg["ollama_url"], cfg["model"], story["title"], article_text
+    )
+  File "/Users/pranavwankhedkar/new_code/ai-news-alert/news/linkedin.py", line 97, in _ask_model
+    with urllib.request.urlopen(request, timeout=600) as response:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/urllib/request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/urllib/request.py", line 487, in open
+    response = self._open(req, data)
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/urllib/request.py", line 504, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/urllib/request.py", line 464, in _call_chain
+    result = func(*args)
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/urllib/request.py", line 1362, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/urllib/request.py", line 1337, in do_open
+    r = h.getresponse()
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/client.py", line 1478, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/client.py", line 343, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/client.py", line 304, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socket.py", line 729, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+TimeoutError: timed out
+[08:03:47] Refreshing stories before drafting…
+[08:03:47] Fetching 16 feeds…
+[08:03:56]   ! Hacker News: HTTP Error 502: Bad Gateway
+[08:03:56]   ! r/LocalLLaMA: HTTP Error 429: Too Many Requests
+[08:03:56]   ! r/MachineLearning: HTTP Error 429: Too Many Requests
+[08:03:56] 39 items fetched, 26 new.
+[08:04:32]   [1/26] 4★ Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2 (36.1s)
+[08:04:44]   [2/26] 2★ Quoting Sarah Drasner (12.3s)
+[08:05:04]   [3/26] 2★ sqlite-utils 4.4 (19.9s)
+[08:05:17]   [4/26] 3★ Programmatic Inference: Compiling Requests into Self-Verifying Program (13.3s)
+[08:05:22]   [5/26] 4★ Perplexity raises at $35B valuation with participation from Nvidia (4.1s)
+[08:05:24]   [6/26] 2★ OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa” (2.5s)
+[08:05:27]   [7/26] 4★ OpenAI’s Skydive offers high-speed voice-controlled computer use (3.3s)
+[08:20:23]   [8/26] 5★ OpenAI claims ChatGPT will use your computer faster than you can with  (895.7s)
+[08:20:28]   [9/26] 4★ Apple says Siri Recap and Live Rewind won’t ship with its latest softw (5.0s)
+[08:20:36]   [10/26] 4★ Apple’s iOS 27.3 update expands Siri AI (7.8s)
+[08:20:40]   [11/26] 3★ Apple is delaying Siri Recap and Live Rewind (4.2s)
+[08:20:44]   [12/26] 3★ The AI clone economy (4.0s)
+[08:29:43]   [13/26] 2★ Is insurance the answer? (539.2s)
+[08:29:46]   [14/26] 5★ Meet Skydive (2.9s)
+[08:29:54]   [15/26] 2★ Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just (8.3s)
+[08:48:07]   [16/26] 4★ Small model edits can remove AI refusal behavior, but a training-based (1092.1s)
+[08:48:10]   [17/26] 3★ What Should Companies Invest in When AI Models Keep Getting Better? (3.7s)
+[09:04:53]   [18/26] 4★ The free Gemini Agent begins rolling out in Gemini app today (1003.1s)
+[09:16:41]   [19/26] 4★ Google’s new Gemini agent takes on Muse and Instinct (707.7s)
+[09:16:50]   [20/26] 3★ Kara raises $8.2M to cool AI chips with lab-grown diamonds (9.3s)
+[09:17:10]   [21/26] 4★ Gemini AI is getting a Muse-like agentic makeover (19.8s)
+[09:17:14]   [22/26] 4★ Publishers say Meta planned book-scanning operation to train AI on mil (3.7s)
+[09:17:17]   [23/26] 3★ Preserving human understanding in the age of superintelligence (3.2s)
+[09:33:08]   [24/26] 3★ Ollive AI keeps agents in check with the Decisions API and Codex (950.6s)
+[09:33:11]   [25/26] 2★ At CodeRabbit, a designer turns ideas into software with Codex (2.8s)
+[09:39:03]   [26/26] 3★ How teams across MIXI build software with Codex (352.7s)
+[09:39:03] Digest updated: /Users/pranavwankhedkar/new_code/ai-news-alert/digest.html
+[09:39:33] LinkedIn draft saved locally: /Users/pranavwankhedkar/new_code/ai-news-alert/data/linkedin-draft.txt
+
+I find myself wondering where the line between tool and agent actually begins. OpenAI is rolling out 'Skydive,' a macOS interface powered by the GPT-6.1 Terra model that can control your computer to complete tasks at 17 times the speed of previous capabilities. By using a live video feed of your screen rather than just screenshots, it can click through apps and edit files with incredible efficiency.
+
+From an epistemological standpoint, we are moving from AI that merely 'suggests' to AI that 'acts.' While OpenAI claims these actions are safer because the system asks permission before deleting files or sending messages, the shift from observation to agency introduces significant risks. If the model misinterprets a visual context, the speed of execution becomes a liability. While developers benefit from rapid deployment, the user bears the risk of unintended actions. We must demand rigorous transparency in how these models interpret visual data to ensure accountability.
+
+As we integrate these agents, we must prioritize building systems that remain legible to human oversight. Start by auditing the permissions you grant to any agentic software today.
+
+#ArtificialIntelligence #DataScience #AIModels #TechEthics
+
+Source: https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use
+[08:07:22] Refreshing stories before drafting…
+[08:07:22] Fetching 16 feeds…
+[08:23:53]   ! Hacker News: HTTP Error 502: Bad Gateway
+[08:23:53]   ! r/LocalLLaMA: HTTP Error 404: Not Found
+[08:23:53]   ! r/MachineLearning: HTTP Error 429: Too Many Requests
+[08:23:53] 54 items fetched, 30 new.
+[08:34:45]   [1/30] 4★ Meta brings Muse to India after forcing Instinct off WhatsApp (652.5s)
+[08:34:58]   [2/30] 2★ Using Fly Sprites as a sandboxed code execution environment for Datase (13.4s)
+[08:35:11]   [3/30] 4★ Allstate finally admits massive tech outage was caused by AI-driven cy (12.6s)
+[08:35:23]   [4/30] 4★ Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valua (12.4s)
+[08:35:41]   [5/30] 4★ Gemini’s computer use is now free on Mac (17.1s)
+[08:35:51]   [6/30] 2★ datasette-agent-sandbox-sprites 0.1a0 (10.0s)
+[08:46:32]   [7/30] 4★ The New York Times reaches AI licensing deal with Google (641.1s)
+[08:46:34]   [8/30] 2★ datasette-agent-sandbox 0.1a0 (1.9s)
+[08:46:36]   [9/30] 4★ Nvidia is latest to challenge Jev with its first open weight decision  (2.8s)
+[08:46:53]   [10/30] 4★ A new kind of cyberattack is targeting coding agents (16.8s)
+[08:47:09]   [11/30] 4★ AI is getting smarter — and better at hiding what it’s up to (15.4s)
+[08:47:26]   [12/30] 3★ Will a cuter robot get physical AI into homes faster? (17.0s)
+[08:47:36]   [13/30] 3★ Muse AI now has a Windows app (10.6s)
+[08:47:57]   [14/30] 4★ AI agents are running into a busywork problem (20.4s)
+[08:48:08]   [15/30] 3★ Wikipedia’s AI woes: Hardware demand triples costs, while scraping str (11.8s)
+[08:48:22]   [16/30] 4★ Google’s Lyria 4 lays out a song’s structure before generating it (13.2s)
+[08:48:33]   [17/30] 4★ Lyria 4: Evolving music generation into co-production (11.5s)
+[09:03:46]   [18/30] 4★ NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-C (913.2s)
+[09:04:01]   [19/30] 4★ Google announces Lyria 4 music AI with more "creative control" (14.4s)
+[09:04:15]   [20/30] 4★ A more helpful creative agent in Google Flow (14.6s)
+[09:49:54]   [21/30] 3★ Dynamic Weird Machine Programming (2738.3s)
+[09:49:57]   [22/30] 1★ The judgement bubble (3.0s)
+[09:55:42]   [23/30] 4★ How Gemini 4 is helping scientists accelerate their research (345.3s)
+[09:55:44]   [24/30] 3★ Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic i (1.8s)
+[09:55:47]   [25/30] 4★ Public’s new trading platform is built around AI (3.0s)
+[10:22:38]   [26/30] 1★ Ask HN: How do I stop getting dumber (1611.2s)
+[10:22:41]   [27/30] 3★ Former Microsoft exec Joe Belfiore is back with a new AI app (2.7s)
+[10:22:49]   [28/30] 4★ Gemini Decision 2: A frontier decision model (8.9s)
+[10:22:54]   [29/30] 3★ How Meesho lets AI clear low-risk pull requests (4.6s)
+[10:22:58]   [30/30] 4★ Introducing Diffusers.js: local image, video and music generation in y (3.9s)
+[10:22:58] Digest updated: /Users/pranavwankhedkar/new_code/ai-news-alert/digest.html
+Traceback (most recent call last):
+  File "/Users/pranavwankhedkar/new_code/ai-news-alert/ainews.py", line 165, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/pranavwankhedkar/new_code/ai-news-alert/ainews.py", line 152, in main
+    return cmd_linkedin_draft(cfg, store)
+  File "/Users/pranavwankhedkar/new_code/ai-news-alert/ainews.py", line 121, in cmd_linkedin_draft
+    path, draft, source_url = linkedin.create_draft(cfg, store, ROOT)
+                              ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/Users/pranavwankhedkar/new_code/ai-news-alert/news/linkedin.py", line 120, in create_draft
+    if len(article_text) < 250:
+               ^^^^^^^^^^^^^^^^
+        continue
+        ^^^^^^^^
+    response = _ask_model(
+    ^
+  File "/Users/pranavwankhedkar/new_code/ai-news-alert/news/linkedin.py", line 97, in _ask_model
+    headers={"Content-Type": "application/json"},
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/urllib/request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/urllib/request.py", line 487, in open
+    response = self._open(req, data)
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/urllib/request.py", line 504, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/urllib/request.py", line 464, in _call_chain
+    result = func(*args)
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/urllib/request.py", line 1362, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/urllib/request.py", line 1337, in do_open
+    r = h.getresponse()
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/client.py", line 1478, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/client.py", line 343, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/client.py", line 304, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socket.py", line 729, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+TimeoutError: timed out
